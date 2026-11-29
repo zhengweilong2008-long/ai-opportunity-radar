@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:57:23.327042+00:00",
+  "generated_at": "2026-11-29T18:03:43.538834+00:00",
   "date": "2026-11-30",
   "hot": [
     {
@@ -267,7 +267,7 @@
     {
       "title_cn": "《GTA 6》的鸟类：罪恶都市和莱昂尼达的野生动物野外指南",
       "title_orig": "The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife",
-      "summary_cn": null,
+      "summary_cn": "介绍《GTA 6》中罪恶都市与莱昂尼达的鸟类及野生动物，以野外指南形式呈现。",
       "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -294,7 +294,7 @@
     {
       "title_cn": "使用 LLM 将 Rockbox 移植到一款售价 9 美元的无文档“YP3”MP3 播放器上",
       "title_orig": "Porting Rockbox to an undocumented $9 AliExpress 'YP3' MP3 player with LLMs",
-      "summary_cn": null,
+      "summary_cn": "借助大语言模型，将 Rockbox 移植到一款无文档的 9 美元 AliExpress 'YP3' MP3 播放器上。",
       "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -321,7 +321,7 @@
     {
       "title_cn": "Inkling、Qwen 和 Unsloth 本地 AI 新手指南",
       "title_orig": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "summary_cn": null,
+      "summary_cn": "面向初学者的本地 AI 入门指南，涉及 Inkling、Qwen 和 Unsloth。",
       "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -348,7 +348,7 @@
     {
       "title_cn": "苹果在9年后将我的开源应用从欧盟App Store中下架",
       "title_orig": "Apple removed my open-source app from EU App Stores after 9 years",
-      "summary_cn": null,
+      "summary_cn": "一位开发者称其开源应用在运营九年后被苹果从欧盟区 App Store 下架。",
       "url": "https://github.com/glushchenko/fsnotes/discussions/2056",
       "source": "hackernews",
       "source_display": "Hacker News",
