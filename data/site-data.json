@@ -1,42 +1,16 @@
 {
-  "generated_at": "2026-12-01T00:01:26.664927+00:00",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-02T00:01:05.814335+00:00",
+  "date": "2026-12-02",
   "hot": [
     {
-      "title_cn": "Anthropic格密码研究发现的初步评估",
-      "title_orig": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-      "summary_cn": "CIRG对Anthropic关于格密码的研究发现进行初步评估。",
-      "url": "https://cirg.org/statements/1/?dedupe",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "AI",
-      "published_at": "2026-12-01 06:55",
-      "score": 73.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 30.0,
-        "时效性": 25.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 157 赞/85 评论；1.1 小时前；1 个独立信源",
-      "opp_type": null,
-      "cost_range": null,
-      "monetization": null,
-      "mvp_plan": null,
-      "risks": null,
-      "next_action": null
-    },
-    {
-      "title_cn": "针对整数格与模格的银河准多项式量子算法",
-      "title_orig": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "summary_cn": "论文提出针对整数格和模格的银河准多项式量子算法。",
-      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "title_cn": "沃伦·巴菲特去世",
+      "title_orig": "Warren Buffett has died",
+      "summary_cn": "标题称沃伦·巴菲特已去世，未提供更多细节。",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-01 07:00",
+      "published_at": "2026-12-02 07:04",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -46,7 +20,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 86 赞/30 评论；1.0 小时前；1 个独立信源",
+      "note": "HN 401 赞/152 评论；0.9 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -55,40 +29,14 @@
       "next_action": null
     },
     {
-      "title_cn": "CrowdGPT：协作训练的AI",
-      "title_orig": "CrowdGPT – A Collaboratively Trained AI",
-      "summary_cn": "CrowdGPT是一种通过协作方式训练的人工智能。",
-      "url": "https://www.crowdgpt.net/",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "AI",
-      "published_at": "2026-12-01 03:48",
-      "score": 73.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 30.0,
-        "时效性": 25.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 254 赞/98 评论；4.2 小时前；1 个独立信源",
-      "opp_type": null,
-      "cost_range": null,
-      "monetization": null,
-      "mvp_plan": null,
-      "risks": null,
-      "next_action": null
-    },
-    {
-      "title_cn": "Usb2shell：插入USB即可获取Linux root权限",
-      "title_orig": "Usb2shell: Root on Linux from a USB Plug-In",
-      "summary_cn": "Usb2shell可通过插入USB设备在Linux系统上获取root权限。",
-      "url": "https://usb2shell.com/",
+      "title_cn": "玩家协助识别炎症性肠病相关细菌",
+      "title_orig": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "summary_cn": "在玩家帮助下，研究人员识别出与炎症性肠病相关的细菌。",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-01 05:26",
+      "published_at": "2026-12-02 04:39",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -98,7 +46,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 80 赞/21 评论；2.6 小时前；1 个独立信源",
+      "note": "HN 90 赞/21 评论；3.4 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -107,14 +55,14 @@
       "next_action": null
     },
     {
-      "title_cn": "人们必须继续掌控未来",
-      "title_orig": "People must remain in control of the future",
-      "summary_cn": "文章主张人们必须保持对未来发展的掌控权。",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "title_cn": "ATProto私有数据协议进入测试阶段",
+      "title_orig": "ATProto's private data protocol is now in beta",
+      "summary_cn": "ATProto的私有数据协议现已进入beta测试阶段。",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-01 02:49",
+      "published_at": "2026-12-02 03:07",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -124,7 +72,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 110 赞/160 评论；5.2 小时前；1 个独立信源",
+      "note": "HN 188 赞/81 评论；4.9 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -133,14 +81,14 @@
       "next_action": null
     },
     {
-      "title_cn": "Behringer关闭运营37年的德国开发中心",
-      "title_orig": "Behringer shuts down its German development center after 37 Years",
-      "summary_cn": "Behringer在运营37年后关闭其德国开发中心。",
-      "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+      "title_cn": "GTA 6与版权的武器化",
+      "title_orig": "GTA 6 and the weaponization of copyright",
+      "summary_cn": "文章讨论GTA 6以及版权被武器化使用的问题。",
+      "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-01 04:35",
+      "published_at": "2026-12-02 05:01",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -150,7 +98,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 200 赞/110 评论；3.4 小时前；1 个独立信源",
+      "note": "HN 157 赞/128 评论；3.0 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -159,24 +107,24 @@
       "next_action": null
     },
     {
-      "title_cn": "Show HN：免费开源DAW设备，支持三大平台",
-      "title_orig": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-      "summary_cn": "一款面向Mac、Windows和Linux的免费开源DAW在Show HN上发布。",
-      "url": "https://devicedaw.github.io/",
+      "title_cn": "Z2RAM宣称SRAM速度且密度更高",
+      "title_orig": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+      "summary_cn": "Z2RAM声称具备SRAM内存速度，同时密度大幅提升。",
+      "url": "https://spectrum.ieee.org/sram-memory-z2ram",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-01 03:18",
-      "score": 73.0,
+      "published_at": "2026-12-02 04:30",
+      "score": 70.9,
       "confidence": "实际热度",
       "reasons": {
-        "互动数据": 30.0,
+        "互动数据": 27.9,
         "时效性": 25.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 70 赞/25 评论；4.7 小时前；1 个独立信源",
+      "note": "HN 58 赞/12 评论；3.5 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -185,24 +133,24 @@
       "next_action": null
     },
     {
-      "title_cn": "一块5090的晶体管数量超过1972年全球总量",
-      "title_orig": "A 5090 has more transistors than existed on the planet in 1972",
-      "summary_cn": "一块5090显卡的晶体管数量超过1972年全球晶体管总数。",
-      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+      "title_cn": "非自然的数学",
+      "title_orig": "Unnatural Maths",
+      "summary_cn": "文章标题为《非自然的数学》，原文未提供更多摘要信息。",
+      "url": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-01 02:28",
-      "score": 73.0,
+      "published_at": "2026-12-02 05:00",
+      "score": 70.9,
       "confidence": "实际热度",
       "reasons": {
-        "互动数据": 30.0,
+        "互动数据": 27.9,
         "时效性": 25.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 301 赞/138 评论；5.5 小时前；1 个独立信源",
+      "note": "HN 45 赞/20 评论；3.0 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -211,24 +159,24 @@
       "next_action": null
     },
     {
-      "title_cn": "写论文已不再是有效信号",
-      "title_orig": "Writing a paper is no longer a signal",
-      "summary_cn": "文章讨论写论文已不再是有力的能力或质量信号。",
-      "url": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+      "title_cn": "一篇报道的成本及取消付费墙后的变化",
+      "title_orig": "The cost of a story, and how it’s gone since we removed the paywall",
+      "summary_cn": "文章讨论一篇报道的成本，以及取消付费墙以来的变化。",
+      "url": "https://www.sltrib.com/annual-report-2026/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-01 05:27",
-      "score": 73.0,
+      "published_at": "2026-12-02 05:14",
+      "score": 70.4,
       "confidence": "实际热度",
       "reasons": {
-        "互动数据": 30.0,
+        "互动数据": 27.4,
         "时效性": 25.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 113 赞/110 评论；2.6 小时前；1 个独立信源",
+      "note": "HN 43 赞/18 评论；2.8 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -237,24 +185,76 @@
       "next_action": null
     },
     {
-      "title_cn": "Heretic开发者Philip Emanuel Weidmann被发现身亡",
-      "title_orig": "Philip Emanuel Weidmann, developer of Heretic, found dead",
-      "summary_cn": "Heretic开发者Philip Emanuel Weidmann被发现死亡。",
-      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+      "title_cn": "Caveling-2-Mini：基于Inkling-2-Mini后训练微调",
+      "title_orig": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+      "summary_cn": "Caveling-2-Mini是对Inkling-2-Mini进行后训练与微调后的版本。",
+      "url": "https://caveman.so/news/introducing-caveling-2-mini",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-01 03:15",
-      "score": 73.0,
+      "published_at": "2026-12-02 05:20",
+      "score": 69.7,
       "confidence": "实际热度",
       "reasons": {
-        "互动数据": 30.0,
+        "互动数据": 26.7,
         "时效性": 25.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 347 赞/104 评论；4.8 小时前；1 个独立信源",
+      "note": "HN 52 赞/9 评论；2.7 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": "亚马逊推出Ergo开放权重模型",
+      "title_orig": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "summary_cn": "亚马逊发布Ergo，称其为快速且具成本效益的开放权重模型。",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-02 01:52",
+      "score": 68.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 20.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 824 赞/356 评论；6.1 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": "Ty 1.0发布：快速Python类型检查器",
+      "title_orig": "Ty 1.0: Fast Python type checker and language server",
+      "summary_cn": "Ty 1.0发布，定位为快速的Python类型检查器和语言服务器。",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-02 00:55",
+      "score": 68.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 20.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 388 赞/96 评论；7.1 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -346,33 +346,6 @@
       "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
     },
     {
-      "title_cn": "Anthropic股价跌破83美元IPO发行价",
-      "title_orig": "Anthropic breaks below $83 IPO price",
-      "summary_cn": "Anthropic股价跌破83美元IPO发行价。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "投资",
-      "published_at": "2026-11-24 21:23",
-      "score": 58.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "真实需求证据": 20.0,
-        "变现路径清晰度": 14.0,
-        "低成本启动适配度": 8.0,
-        "趋势增长潜力": 6.0,
-        "竞争与差异化": 5.0,
-        "个人可执行性": 5.0
-      },
-      "note": "高互动（真实数据）；提及付费/API/订阅模式（待验证）；未明确低成本属性；规则评分，待人工复核",
-      "opp_type": "投资",
-      "cost_range": "预估 ¥0–2,000（主要是个人时间成本；域名/服务器等小额支出）",
-      "monetization": "变现路径待验证：建议先阅读原文确认付费模式，再找 3–5 个潜在付费用户访谈。理论上的盈利空间不等于已验证收入。",
-      "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
-      "risks": "主要风险：需求真实性未验证；竞争格局未调研；热度不等于付费意愿。",
-      "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
-    },
-    {
       "title_cn": "Arbitrica：对抗定价算法的比价AI代理",
       "title_orig": "Arbitrica: Agent that finds hidden prices & fights pricing algorithms",
       "summary_cn": "Arbitrica是一款AI代理，可从195个国家搜索并找出全球最低价，在用户付款前准备好结账信息。",
@@ -398,12 +371,39 @@
       "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
       "risks": "主要风险：需求真实性未验证；竞争格局未调研；热度不等于付费意愿。",
       "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
+    },
+    {
+      "title_cn": "M-Vave FM-1 FM合成器与开源的成功",
+      "title_orig": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "summary_cn": "文章讨论M-Vave FM-1 FM合成器，并探讨开源模式取得的成功。",
+      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-11-24 23:43",
+      "score": 58.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "真实需求证据": 14.0,
+        "变现路径清晰度": 6.0,
+        "低成本启动适配度": 16.0,
+        "趋势增长潜力": 9.0,
+        "竞争与差异化": 5.0,
+        "个人可执行性": 8.0
+      },
+      "note": "中等互动（真实数据）；未提及明确付费模式；开源/个人项目属性，启动成本低；规则评分，待人工复核",
+      "opp_type": "创业",
+      "cost_range": "预估 ¥0–2,000（主要是个人时间成本；域名/服务器等小额支出）",
+      "monetization": "变现路径待验证：建议先阅读原文确认付费模式，再找 3–5 个潜在付费用户访谈。理论上的盈利空间不等于已验证收入。",
+      "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
+      "risks": "主要风险：需求真实性未验证；竞争格局未调研；热度不等于付费意愿。",
+      "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
     }
   ],
   "stats": {
-    "last_ok": "2026-12-01 08:00",
+    "last_ok": "2026-12-02 08:00",
     "success_rate": 1.0,
-    "runs_total": 54,
+    "runs_total": 55,
     "hot_count": 10,
     "opp_count": 5
   },
@@ -413,8 +413,8 @@
       "display_name": "GitHub Star 增速",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-11-30T23:59:40.033751+00:00",
-      "items_collected": 234,
+      "last_success_at": "2026-12-01T23:59:30.555995+00:00",
+      "items_collected": 235,
       "last_error": null
     },
     {
@@ -422,7 +422,7 @@
       "display_name": "GitHub Trending",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-11-30T23:59:32.718283+00:00",
+      "last_success_at": "2026-12-01T23:59:23.502067+00:00",
       "items_collected": 148,
       "last_error": null
     },
@@ -431,7 +431,7 @@
       "display_name": "GitHub Trending 分语言",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-11-30T23:59:43.993881+00:00",
+      "last_success_at": "2026-12-01T23:59:34.863280+00:00",
       "items_collected": 355,
       "last_error": null
     },
@@ -440,8 +440,8 @@
       "display_name": "Google DeepMind",
       "url": "https://deepmind.google/",
       "status": "ok",
-      "last_success_at": "2026-12-01T00:00:37.796944+00:00",
-      "items_collected": 35,
+      "last_success_at": "2026-12-02T00:00:35.124829+00:00",
+      "items_collected": 37,
       "last_error": null
     },
     {
@@ -449,8 +449,8 @@
       "display_name": "Google Trends",
       "url": "https://trends.google.com/trends/",
       "status": "ok",
-      "last_success_at": "2026-12-01T00:00:39.549922+00:00",
-      "items_collected": 520,
+      "last_success_at": "2026-12-02T00:00:37.803579+00:00",
+      "items_collected": 530,
       "last_error": null
     },
     {
@@ -458,8 +458,8 @@
       "display_name": "Hacker News",
       "url": "https://news.ycombinator.com/",
       "status": "ok",
-      "last_success_at": "2026-12-01T00:00:21.392893+00:00",
-      "items_collected": 1405,
+      "last_success_at": "2026-12-02T00:00:10.999505+00:00",
+      "items_collected": 1435,
       "last_error": null
     },
     {
@@ -467,8 +467,8 @@
       "display_name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "status": "ok",
-      "last_success_at": "2026-12-01T00:00:27.338861+00:00",
-      "items_collected": 92,
+      "last_success_at": "2026-12-02T00:00:17.433864+00:00",
+      "items_collected": 94,
       "last_error": null
     },
     {
@@ -476,8 +476,8 @@
       "display_name": "OpenAI News",
       "url": "https://openai.com/news/",
       "status": "ok",
-      "last_success_at": "2026-12-01T00:00:25.307365+00:00",
-      "items_collected": 159,
+      "last_success_at": "2026-12-02T00:00:15.123584+00:00",
+      "items_collected": 160,
       "last_error": null
     },
     {
@@ -485,8 +485,8 @@
       "display_name": "Product Hunt",
       "url": "https://www.producthunt.com/",
       "status": "ok",
-      "last_success_at": "2026-12-01T00:00:23.114542+00:00",
-      "items_collected": 959,
+      "last_success_at": "2026-12-02T00:00:12.886142+00:00",
+      "items_collected": 979,
       "last_error": null
     },
     {
@@ -503,8 +503,8 @@
       "display_name": "SEC EDGAR",
       "url": "https://www.sec.gov/edgar/search/",
       "status": "ok",
-      "last_success_at": "2026-12-01T00:00:36.018587+00:00",
-      "items_collected": 1280,
+      "last_success_at": "2026-12-02T00:00:33.279489+00:00",
+      "items_collected": 1320,
       "last_error": null
     },
     {
@@ -512,12 +512,19 @@
       "display_name": "TechCrunch",
       "url": "https://techcrunch.com/",
       "status": "ok",
-      "last_success_at": "2026-12-01T00:00:29.105041+00:00",
-      "items_collected": 684,
+      "last_success_at": "2026-12-02T00:00:19.217742+00:00",
+      "items_collected": 704,
       "last_error": null
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-02 07:59",
+      "status": "success",
+      "new_items": 146,
+      "deduped_count": 125,
+      "failed_sources": []
+    },
     {
       "started_at": "2026-12-01 07:59",
       "status": "success",
@@ -579,13 +586,6 @@
       "status": "success",
       "new_items": 147,
       "deduped_count": 123,
-      "failed_sources": []
-    },
-    {
-      "started_at": "2026-11-23 07:59",
-      "status": "success",
-      "new_items": 88,
-      "deduped_count": 182,
       "failed_sources": []
     }
   ]
