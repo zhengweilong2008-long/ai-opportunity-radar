@@ -1,16 +1,42 @@
 {
-  "generated_at": "2026-12-04T00:01:47.592727+00:00",
-  "date": "2026-12-04",
+  "generated_at": "2026-12-05T00:01:16.077322+00:00",
+  "date": "2026-12-05",
   "hot": [
     {
-      "title_cn": "macOS 27.3 新增辅助功能权限警告引争议",
-      "title_orig": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
-      "summary_cn": "macOS 27.3 引入新的“辅助功能”权限警告，被指过于荒谬。",
-      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "title_cn": "美国银行向Reddit、X等广告巨头共享社保号",
+      "title_orig": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "summary_cn": "美国银行将社会安全号码共享给Reddit、X等广告巨头。",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-04 05:41",
+      "published_at": "2026-12-04 20:37",
+      "score": 74.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 20.0,
+        "独立信源": 12.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 630 赞/247 评论；11.4 小时前；2 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": "Claude仍会中招旧版越狱攻击",
+      "title_orig": "Claude still falls for old jailbreak exploits",
+      "summary_cn": "Claude依然会被旧的越狱手法攻破。",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-05 02:03",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -20,7 +46,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 139 赞/78 评论；2.3 小时前；1 个独立信源",
+      "note": "HN 263 赞/141 评论；6.0 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -29,14 +55,14 @@
       "next_action": null
     },
     {
-      "title_cn": "NixOS 26.11 发布",
-      "title_orig": "NixOS 26.11",
-      "summary_cn": "NixOS 26.11 版本已发布。",
-      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "title_cn": "Thunderbird迎来新篇章：成立技术公司",
+      "title_orig": "Our next chapter: Thunderbird Technologies Corporation",
+      "summary_cn": "Thunderbird宣布成立Thunderbird Technologies Corporation，开启新阶段。",
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-04 03:24",
+      "published_at": "2026-12-05 02:12",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -46,7 +72,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 316 赞/137 评论；4.6 小时前；1 个独立信源",
+      "note": "HN 153 赞/89 评论；5.8 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -55,14 +81,14 @@
       "next_action": null
     },
     {
-      "title_cn": "未修改的748B DeepSeek-v4.1-Flash跑在单张RTX 4090上",
-      "title_orig": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "summary_cn": "未修改的748B参数DeepSeek-v4.1-Flash模型可在单张RTX 4090上运行。",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "title_cn": "衡量模型能力以把控前沿进展",
+      "title_orig": "Measuring model capabilities for pacing the frontier",
+      "summary_cn": "探讨如何衡量模型能力，以便把控前沿发展节奏。",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-04 04:30",
+      "published_at": "2026-12-05 03:32",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -72,7 +98,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 131 赞/30 评论；3.5 小时前；1 个独立信源",
+      "note": "HN 115 赞/47 评论；4.5 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -81,14 +107,14 @@
       "next_action": null
     },
     {
-      "title_cn": "Tailscale v1.106 引入后量子密钥交换",
-      "title_orig": "Post-quantum key exchange in Tailscale v1.106",
-      "summary_cn": "Tailscale v1.106 版本加入后量子密钥交换功能。",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "title_cn": "可靠消息称ECC P-256已被攻破",
+      "title_orig": "I just heard from a reliable source that ECC P-256 was broken",
+      "summary_cn": "据可靠消息来源，ECC P-256已被攻破。",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-04 02:29",
+      "published_at": "2026-12-05 05:25",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -98,7 +124,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 252 赞/42 评论；5.5 小时前；1 个独立信源",
+      "note": "HN 198 赞/75 评论；2.6 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -107,66 +133,14 @@
       "next_action": null
     },
     {
-      "title_cn": "量子紧急情况下如何硬分叉保住大部分资金",
-      "title_orig": "How to hard-fork to save most funds in a quantum emergency (2024)",
-      "summary_cn": "探讨在量子紧急情况下通过硬分叉保全大部分资金的方法。",
-      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-04 04:15",
-      "score": 73.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 30.0,
-        "时效性": 25.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 114 赞/34 评论；3.8 小时前；1 个独立信源",
-      "opp_type": null,
-      "cost_range": null,
-      "monetization": null,
-      "mvp_plan": null,
-      "risks": null,
-      "next_action": null
-    },
-    {
-      "title_cn": "Flux 3.1 图像模型发布",
-      "title_orig": "Flux 3.1 Image",
-      "summary_cn": "Flux 3.1 图像模型发布。",
-      "url": "https://bfl.ai/blog/flux-3-1",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-04 02:30",
-      "score": 73.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 30.0,
-        "时效性": 25.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 91 赞/21 评论；5.5 小时前；1 个独立信源",
-      "opp_type": null,
-      "cost_range": null,
-      "monetization": null,
-      "mvp_plan": null,
-      "risks": null,
-      "next_action": null
-    },
-    {
-      "title_cn": "雷德蒙德警方秘密实施AI大规模监控",
-      "title_orig": "Redmond WA Police secretly implemented AI mass surveillance",
-      "summary_cn": "华盛顿州雷德蒙德警方被曝秘密部署AI大规模监控。",
-      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "title_cn": "LLM用汇编语言编写C64 3D第一人称游戏",
+      "title_orig": "C64 3D first person game written in assembly by an LLM",
+      "summary_cn": "一个大语言模型以汇编语言为Commodore 64开发了一款3D第一人称游戏。",
+      "url": "https://github.com/needlestack/lest-c64",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "AI",
-      "published_at": "2026-12-04 04:58",
+      "published_at": "2026-12-05 03:33",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -176,7 +150,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 205 赞/161 评论；3.0 小时前；1 个独立信源",
+      "note": "HN 90 赞/31 评论；4.5 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -185,14 +159,14 @@
       "next_action": null
     },
     {
-      "title_cn": "21年历史的Linux严重漏洞可绕过防火墙规则",
-      "title_orig": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
-      "summary_cn": "一个存在21年的Linux严重漏洞可让黑客绕过防火墙规则。",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "title_cn": "Darling项目：Steam、WebKit与通往Mac OS 9之路",
+      "title_orig": "Darling: Steam, WebKit and the Road to Mac OS 9",
+      "summary_cn": "Darling项目探讨Steam、WebKit以及通向Mac OS 9兼容层的技术路径。",
+      "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-04 04:12",
+      "published_at": "2026-12-05 02:28",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -202,7 +176,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 77 赞/31 评论；3.8 小时前；1 个独立信源",
+      "note": "HN 109 赞/19 评论；5.5 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -211,24 +185,24 @@
       "next_action": null
     },
     {
-      "title_cn": "Prelude 9B：欧洲开源模型发布",
-      "title_orig": "Prelude 9B open European model",
-      "summary_cn": "Prelude 9B 是一款来自欧洲的开放模型。",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "title_cn": "游戏《Rust》正被用C#重写",
+      "title_orig": "Rust (game) is being rewritten in C#",
+      "summary_cn": "游戏《Rust》正在进行用C#语言重写的开发工作。",
+      "url": "https://rust.facepunch.com/news/skin-deep#RustEngine",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-04 01:32",
-      "score": 68.0,
+      "published_at": "2026-12-05 02:57",
+      "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
         "互动数据": 30.0,
-        "时效性": 20.0,
+        "时效性": 25.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 750 赞/183 评论；6.5 小时前；1 个独立信源",
+      "note": "HN 60 赞/72 评论；5.1 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -237,24 +211,50 @@
       "next_action": null
     },
     {
-      "title_cn": "开放权重模型落后多少？",
-      "title_orig": "How Far Behind Are Open-Weight Models?",
-      "summary_cn": "探讨开放权重模型与前沿模型之间的差距。",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "title_cn": "如何查找并升级P-256、ED25519和Curve25519的SSH与PGP密钥",
+      "title_orig": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "summary_cn": "介绍查找并升级使用P-256、ED25519和Curve25519的SSH与PGP密钥的方法。",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-04 00:22",
-      "score": 68.0,
+      "published_at": "2026-12-05 06:28",
+      "score": 70.5,
       "confidence": "实际热度",
       "reasons": {
-        "互动数据": 30.0,
-        "时效性": 20.0,
+        "互动数据": 27.5,
+        "时效性": 25.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 469 赞/394 评论；7.6 小时前；1 个独立信源",
+      "note": "HN 39 赞/23 评论；1.5 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": "英伟达因内部控制重大缺陷推迟季报",
+      "title_orig": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+      "summary_cn": "英伟达因内部控制存在重大缺陷，推迟发布季度财务报告。",
+      "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-05 06:12",
+      "score": 69.5,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 26.5,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 46 赞/11 评论；1.8 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -319,33 +319,6 @@
       "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
     },
     {
-      "title_cn": "Arbitrica：对抗定价算法的比价AI代理",
-      "title_orig": "Arbitrica: Agent that finds hidden prices & fights pricing algorithms",
-      "summary_cn": "Arbitrica是一款AI代理，可从195个国家搜索并找出全球最低价，在用户付款前准备好结账信息。",
-      "url": "https://www.producthunt.com/r/W5GP4HCVG27USC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Opportunity+Radar+%28ID%3A+308519%29",
-      "source": "producthunt",
-      "source_display": "Product Hunt",
-      "category": "AI",
-      "published_at": "2026-11-27 16:01",
-      "score": 58.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "真实需求证据": 14.0,
-        "变现路径清晰度": 14.0,
-        "低成本启动适配度": 8.0,
-        "趋势增长潜力": 12.0,
-        "竞争与差异化": 5.0,
-        "个人可执行性": 5.0
-      },
-      "note": "中等互动（真实数据）；提及付费/API/订阅模式（待验证）；未明确低成本属性；规则评分，待人工复核",
-      "opp_type": "AI",
-      "cost_range": "预估 ¥0–2,000（主要是个人时间成本；域名/服务器等小额支出）",
-      "monetization": "变现路径待验证：建议先阅读原文确认付费模式，再找 3–5 个潜在付费用户访谈。理论上的盈利空间不等于已验证收入。",
-      "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
-      "risks": "主要风险：需求真实性未验证；竞争格局未调研；热度不等于付费意愿。",
-      "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
-    },
-    {
       "title_cn": "M-Vave FM-1 FM合成器与开源的成功",
       "title_orig": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
       "summary_cn": "文章讨论M-Vave FM-1 FM合成器，并探讨开源模式取得的成功。",
@@ -398,12 +371,39 @@
       "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
       "risks": "主要风险：需求真实性未验证；竞争格局未调研；热度不等于付费意愿。",
       "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
+    },
+    {
+      "title_cn": "开源体积捕捉技术",
+      "title_orig": "Open Source Volumetric Capture",
+      "summary_cn": "介绍开源体积捕捉方案，用于三维重建与动态场景采集。",
+      "url": "https://ritmps.github.io/chumps/",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-05 02:01",
+      "score": 58.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "真实需求证据": 14.0,
+        "变现路径清晰度": 6.0,
+        "低成本启动适配度": 16.0,
+        "趋势增长潜力": 9.0,
+        "竞争与差异化": 5.0,
+        "个人可执行性": 8.0
+      },
+      "note": "中等互动（真实数据）；未提及明确付费模式；开源/个人项目属性，启动成本低；规则评分，待人工复核",
+      "opp_type": "创业",
+      "cost_range": "预估 ¥0–2,000（主要是个人时间成本；域名/服务器等小额支出）",
+      "monetization": "变现路径待验证：建议先阅读原文确认付费模式，再找 3–5 个潜在付费用户访谈。理论上的盈利空间不等于已验证收入。",
+      "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
+      "risks": "主要风险：需求真实性未验证；竞争格局未调研；热度不等于付费意愿。",
+      "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
     }
   ],
   "stats": {
-    "last_ok": "2026-12-04 08:00",
+    "last_ok": "2026-12-05 08:00",
     "success_rate": 1.0,
-    "runs_total": 57,
+    "runs_total": 58,
     "hot_count": 10,
     "opp_count": 5
   },
@@ -413,8 +413,8 @@
       "display_name": "GitHub Star 增速",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-03T23:59:52.035774+00:00",
-      "items_collected": 242,
+      "last_success_at": "2026-12-04T23:59:46.324776+00:00",
+      "items_collected": 248,
       "last_error": null
     },
     {
@@ -422,7 +422,7 @@
       "display_name": "GitHub Trending",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-03T23:59:44.650013+00:00",
+      "last_success_at": "2026-12-04T23:59:39.171160+00:00",
       "items_collected": 148,
       "last_error": null
     },
@@ -431,7 +431,7 @@
       "display_name": "GitHub Trending 分语言",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-03T23:59:56.508886+00:00",
+      "last_success_at": "2026-12-04T23:59:51.776406+00:00",
       "items_collected": 355,
       "last_error": null
     },
@@ -440,7 +440,7 @@
       "display_name": "Google DeepMind",
       "url": "https://deepmind.google/",
       "status": "ok",
-      "last_success_at": "2026-12-04T00:00:51.578767+00:00",
+      "last_success_at": "2026-12-05T00:00:42.104391+00:00",
       "items_collected": 38,
       "last_error": null
     },
@@ -449,8 +449,8 @@
       "display_name": "Google Trends",
       "url": "https://trends.google.com/trends/",
       "status": "ok",
-      "last_success_at": "2026-12-04T00:00:53.343707+00:00",
-      "items_collected": 549,
+      "last_success_at": "2026-12-05T00:00:43.839208+00:00",
+      "items_collected": 559,
       "last_error": null
     },
     {
@@ -458,8 +458,8 @@
       "display_name": "Hacker News",
       "url": "https://news.ycombinator.com/",
       "status": "ok",
-      "last_success_at": "2026-12-04T00:00:35.719888+00:00",
-      "items_collected": 1493,
+      "last_success_at": "2026-12-05T00:00:28.699332+00:00",
+      "items_collected": 1523,
       "last_error": null
     },
     {
@@ -467,8 +467,8 @@
       "display_name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "status": "ok",
-      "last_success_at": "2026-12-04T00:00:42.097298+00:00",
-      "items_collected": 100,
+      "last_success_at": "2026-12-05T00:00:34.506323+00:00",
+      "items_collected": 102,
       "last_error": null
     },
     {
@@ -476,8 +476,8 @@
       "display_name": "OpenAI News",
       "url": "https://openai.com/news/",
       "status": "ok",
-      "last_success_at": "2026-12-04T00:00:39.786358+00:00",
-      "items_collected": 170,
+      "last_success_at": "2026-12-05T00:00:32.620694+00:00",
+      "items_collected": 172,
       "last_error": null
     },
     {
@@ -485,8 +485,8 @@
       "display_name": "Product Hunt",
       "url": "https://www.producthunt.com/",
       "status": "ok",
-      "last_success_at": "2026-12-04T00:00:37.612468+00:00",
-      "items_collected": 1019,
+      "last_success_at": "2026-12-05T00:00:30.704759+00:00",
+      "items_collected": 1039,
       "last_error": null
     },
     {
@@ -503,8 +503,8 @@
       "display_name": "SEC EDGAR",
       "url": "https://www.sec.gov/edgar/search/",
       "status": "ok",
-      "last_success_at": "2026-12-04T00:00:49.556691+00:00",
-      "items_collected": 1400,
+      "last_success_at": "2026-12-05T00:00:40.202777+00:00",
+      "items_collected": 1440,
       "last_error": null
     },
     {
@@ -512,12 +512,19 @@
       "display_name": "TechCrunch",
       "url": "https://techcrunch.com/",
       "status": "ok",
-      "last_success_at": "2026-12-04T00:00:43.898522+00:00",
-      "items_collected": 744,
+      "last_success_at": "2026-12-05T00:00:35.925370+00:00",
+      "items_collected": 756,
       "last_error": null
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-05 07:59",
+      "status": "success",
+      "new_items": 142,
+      "deduped_count": 129,
+      "failed_sources": []
+    },
     {
       "started_at": "2026-12-04 07:59",
       "status": "success",
@@ -579,13 +586,6 @@
       "status": "success",
       "new_items": 87,
       "deduped_count": 183,
-      "failed_sources": []
-    },
-    {
-      "started_at": "2026-11-26 07:59",
-      "status": "success",
-      "new_items": 143,
-      "deduped_count": 126,
       "failed_sources": []
     }
   ]
