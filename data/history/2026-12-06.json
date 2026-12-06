@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T00:13:02.900722+00:00",
+  "generated_at": "2026-12-06T00:24:27.893505+00:00",
   "date": "2026-12-06",
   "hot": [
     {
-      "title_cn": null,
+      "title_cn": "OpenBridge：面向工业界面的现代标准",
       "title_orig": "OpenBridge, a modern standard for industrial UIs",
-      "summary_cn": null,
+      "summary_cn": "OpenBridge 是一项用于工业用户界面的现代化标准。",
       "url": "https://www.openbridge.no",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -29,9 +29,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "DKIM 生不逢时：CVE-2008-0166 二十年回顾",
       "title_orig": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "summary_cn": null,
+      "summary_cn": "文章回顾 DKIM 推出时机不佳及 CVE-2008-0166 漏洞二十周年。",
       "url": "https://dreamstation.systems/personal/dkimdebian.html",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -55,9 +55,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "密码学传闻愈发具体",
       "title_orig": "Cryptography rumors are getting more specific",
-      "summary_cn": null,
+      "summary_cn": "有关密码学的传闻正变得越来越具体。",
       "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -81,9 +81,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "RSS 依然好用",
       "title_orig": "RSS Still Works",
-      "summary_cn": null,
+      "summary_cn": "RSS 这一技术至今仍然可用且有效。",
       "url": "https://toolbox.rss.here.now/",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -107,9 +107,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "为什么至少需要第三个移动操作系统选择",
       "title_orig": "The need for at least a third mobile OS option",
-      "summary_cn": null,
+      "summary_cn": "文章论述了移动操作系统市场需要至少第三个可选系统的必要性。",
       "url": "https://blog.ovalerio.net/archives/3359",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -133,9 +133,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "写给讨厌科幻小说的人的科幻作品",
       "title_orig": "Science Fiction for People Who Hate Science Fiction",
-      "summary_cn": null,
+      "summary_cn": "文章推荐适合自称不喜欢科幻小说的读者的科幻作品。",
       "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -159,9 +159,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "巴西向谷歌开出YouTube假AI医生账单",
       "title_orig": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "summary_cn": null,
+      "summary_cn": "巴西就YouTube上伪造AI医生的内容向谷歌开出罚单。",
       "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -185,9 +185,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "Anthropic未能兑现其理想承诺",
       "title_orig": "Anthropic is not living up to its ideals",
-      "summary_cn": null,
+      "summary_cn": "文章批评Anthropic的实际行为与其宣称的理想不符。",
       "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -211,9 +211,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "我决定将GTK绑定项目存档",
       "title_orig": "I'm Archiving the GTK Bindings",
-      "summary_cn": null,
+      "summary_cn": "作者宣布将停止维护并存档其GTK绑定项目。",
       "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -237,9 +237,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "Anthropic 与 OpenAI 就密码学近期进展发布联合声明",
       "title_orig": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "summary_cn": null,
+      "summary_cn": "Anthropic 与 OpenAI 联合发布关于密码学领域近期进展的声明。",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -319,9 +319,9 @@
       "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
     },
     {
-      "title_cn": null,
+      "title_cn": "你的注意力值10万美元",
       "title_orig": "Your Attention Costs $100k",
-      "summary_cn": null,
+      "summary_cn": "文章指出专注注意力极其宝贵，价值可达10万美元，提醒人们谨慎分配注意力资源。",
       "url": "https://tornikeo.com/your-attention-costs-100k/",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -346,9 +346,9 @@
       "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
     },
     {
-      "title_cn": null,
+      "title_cn": "CybeDefend开源：编码代理可运行的开源Snyk替代方案",
       "title_orig": "CybeDefend Open Source: The open source Snyk alternative your coding agent runs",
-      "summary_cn": null,
+      "summary_cn": "CybeDefend现已开源，作为编码代理的安全审计技能，一条命令即可完成全面审计，AI扫描业务逻辑与访问漏洞并用测试证明，背后是可自托管的AppSec平台。",
       "url": "https://www.producthunt.com/r/JIGCKAOJH3ND3H?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Opportunity+Radar+%28ID%3A+308519%29",
       "source": "producthunt",
       "source_display": "Product Hunt",
