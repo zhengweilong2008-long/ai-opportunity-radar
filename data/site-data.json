@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T00:04:37.874752+00:00",
+  "generated_at": "2026-12-08T06:43:31.956788+00:00",
   "date": "2026-12-08",
   "hot": [
     {
-      "title_cn": null,
+      "title_cn": "Linux 4.11 起非特权用户可劫持 TCP 端口",
       "title_orig": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "summary_cn": null,
+      "summary_cn": "自 Linux 4.11 内核起，非特权用户可劫持 TCP 端口。",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -29,9 +29,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "感谢 HN：六年数学历程",
       "title_orig": "Thank You HN: Six Years of Mathematics",
-      "summary_cn": null,
+      "summary_cn": "一篇感谢 HN 的文章，回顾六年数学历程。",
       "url": "https://news.ycombinator.com/item?id=50798828",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -55,9 +55,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "21 年 Linux 内核漏洞可借 IPv6 包绕过防火墙",
       "title_orig": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
-      "summary_cn": null,
+      "summary_cn": "一个存在 21 年的 Linux 内核漏洞，可通过构造 IPv6 数据包绕过防火墙。",
       "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -81,9 +81,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "Cohere Transcribe 2：开放权重语音识别",
       "title_orig": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "summary_cn": null,
+      "summary_cn": "Cohere Transcribe 2 是一款开放权重的语音识别模型。",
       "url": "https://cohere.com/blog/transcribe-2",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -107,9 +107,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "GitHub Actions 造成的中断",
       "title_orig": "Disruption with GitHub Actions",
-      "summary_cn": null,
+      "summary_cn": "使用 GitHub Actions 造成中断。",
       "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -133,9 +133,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "Show HN：储蓄可终身维持的地图",
       "title_orig": "Show HN: A map of where your savings would last a lifetime",
-      "summary_cn": null,
+      "summary_cn": "一张展示你的储蓄在哪些地方能维持一生的地图。",
       "url": "https://wheretoretire.app",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -159,9 +159,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "Show HN：注册3美元T恤上的失效微软链接",
       "title_orig": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-      "summary_cn": null,
+      "summary_cn": "我发现一件3美元T恤上的失效微软URL，并将其注册。",
       "url": "https://defyallchallenges.com/",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -185,9 +185,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "他们正在现场进行氛围编程",
       "title_orig": "They are vibecoding in the field",
-      "summary_cn": null,
+      "summary_cn": "他们正在实际场景中采用 vibecoding 的方式编程。",
       "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -211,9 +211,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "Ask HN：学习是浪费时间吗？",
       "title_orig": "Ask HN: Is Learning a Waste of Time?",
-      "summary_cn": null,
+      "summary_cn": "讨论学习是否浪费时间。",
       "url": "https://news.ycombinator.com/item?id=50797973",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -237,9 +237,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "小小善举比你想象中更重要（2023）",
       "title_orig": "Small acts of kindness matter more than you think (2023)",
-      "summary_cn": null,
+      "summary_cn": "微小善举的重要性比你想象的更大（2023）。",
       "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -319,9 +319,9 @@
       "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
     },
     {
-      "title_cn": null,
+      "title_cn": "让开源模型成为数学家可靠的研究助手",
       "title_orig": "Making open-source models reliable research assistants for mathematicians",
-      "summary_cn": null,
+      "summary_cn": "目标是让开源模型成为数学家可信赖的研究助手。",
       "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -346,9 +346,9 @@
       "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
     },
     {
-      "title_cn": null,
+      "title_cn": "LLM界面坏味道及如何避免",
       "title_orig": "LLM UI smells and how to avoid them",
-      "summary_cn": null,
+      "summary_cn": "介绍LLM界面中的坏味道以及避免它们的方法。",
       "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "source": "hackernews",
       "source_display": "Hacker News",
