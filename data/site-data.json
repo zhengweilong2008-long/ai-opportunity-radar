@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-08T06:43:31.956788+00:00",
-  "date": "2026-12-08",
+  "generated_at": "2026-12-09T00:05:38.076519+00:00",
+  "date": "2026-12-09",
   "hot": [
     {
-      "title_cn": "Linux 4.11 起非特权用户可劫持 TCP 端口",
-      "title_orig": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "summary_cn": "自 Linux 4.11 内核起，非特权用户可劫持 TCP 端口。",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "title_cn": null,
+      "title_orig": "After the Lead Detonation in Iowa",
+      "summary_cn": null,
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-08 05:06",
+      "published_at": "2026-12-09 04:58",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -20,7 +20,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 313 赞/61 评论；2.9 小时前；1 个独立信源",
+      "note": "HN 230 赞/122 评论；3.1 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -29,14 +29,14 @@
       "next_action": null
     },
     {
-      "title_cn": "感谢 HN：六年数学历程",
-      "title_orig": "Thank You HN: Six Years of Mathematics",
-      "summary_cn": "一篇感谢 HN 的文章，回顾六年数学历程。",
-      "url": "https://news.ycombinator.com/item?id=50798828",
+      "title_cn": null,
+      "title_orig": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "summary_cn": null,
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
       "source": "hackernews",
       "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-08 02:46",
+      "category": "AI",
+      "published_at": "2026-12-09 03:57",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -46,7 +46,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 554 赞/75 评论；5.2 小时前；1 个独立信源",
+      "note": "HN 136 赞/41 评论；4.1 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -55,14 +55,14 @@
       "next_action": null
     },
     {
-      "title_cn": "21 年 Linux 内核漏洞可借 IPv6 包绕过防火墙",
-      "title_orig": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
-      "summary_cn": "一个存在 21 年的 Linux 内核漏洞，可通过构造 IPv6 数据包绕过防火墙。",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "title_cn": null,
+      "title_orig": "Vega",
+      "summary_cn": null,
+      "url": "https://www.nianticspatial.com/blog/vega",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-08 05:20",
+      "published_at": "2026-12-09 03:19",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -72,7 +72,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 112 赞/18 评论；2.7 小时前；1 个独立信源",
+      "note": "HN 245 赞/54 评论；4.7 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -81,14 +81,14 @@
       "next_action": null
     },
     {
-      "title_cn": "Cohere Transcribe 2：开放权重语音识别",
-      "title_orig": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "summary_cn": "Cohere Transcribe 2 是一款开放权重的语音识别模型。",
-      "url": "https://cohere.com/blog/transcribe-2",
+      "title_cn": null,
+      "title_orig": "What are OnlyFans creators really selling?",
+      "summary_cn": null,
+      "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-08 03:49",
+      "published_at": "2026-12-09 04:38",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -98,7 +98,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 203 赞/73 评论；4.2 小时前；1 个独立信源",
+      "note": "HN 45 赞/76 评论；3.4 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -107,14 +107,14 @@
       "next_action": null
     },
     {
-      "title_cn": "GitHub Actions 造成的中断",
-      "title_orig": "Disruption with GitHub Actions",
-      "summary_cn": "使用 GitHub Actions 造成中断。",
-      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "title_cn": null,
+      "title_orig": "Why I worry about superhuman AI persuasion",
+      "summary_cn": null,
+      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
       "source": "hackernews",
       "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-08 03:30",
+      "category": "AI",
+      "published_at": "2026-12-09 03:15",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -124,7 +124,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 87 赞/57 评论；4.5 小时前；1 个独立信源",
+      "note": "HN 43 赞/65 评论；4.8 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -133,66 +133,14 @@
       "next_action": null
     },
     {
-      "title_cn": "Show HN：储蓄可终身维持的地图",
-      "title_orig": "Show HN: A map of where your savings would last a lifetime",
-      "summary_cn": "一张展示你的储蓄在哪些地方能维持一生的地图。",
-      "url": "https://wheretoretire.app",
+      "title_cn": null,
+      "title_orig": "Nano Banana 3",
+      "summary_cn": null,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-08 02:50",
-      "score": 73.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 30.0,
-        "时效性": 25.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 60 赞/42 评论；5.2 小时前；1 个独立信源",
-      "opp_type": null,
-      "cost_range": null,
-      "monetization": null,
-      "mvp_plan": null,
-      "risks": null,
-      "next_action": null
-    },
-    {
-      "title_cn": "Show HN：注册3美元T恤上的失效微软链接",
-      "title_orig": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
-      "summary_cn": "我发现一件3美元T恤上的失效微软URL，并将其注册。",
-      "url": "https://defyallchallenges.com/",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-08 03:11",
-      "score": 71.1,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 28.1,
-        "时效性": 25.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 54 赞/15 评论；4.8 小时前；1 个独立信源",
-      "opp_type": null,
-      "cost_range": null,
-      "monetization": null,
-      "mvp_plan": null,
-      "risks": null,
-      "next_action": null
-    },
-    {
-      "title_cn": "他们正在现场进行氛围编程",
-      "title_orig": "They are vibecoding in the field",
-      "summary_cn": "他们正在实际场景中采用 vibecoding 的方式编程。",
-      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-08 01:00",
+      "published_at": "2026-12-09 01:03",
       "score": 68.0,
       "confidence": "实际热度",
       "reasons": {
@@ -202,7 +150,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 401 赞/248 评论；7.0 小时前；1 个独立信源",
+      "note": "HN 773 赞/383 评论；7.0 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -211,14 +159,14 @@
       "next_action": null
     },
     {
-      "title_cn": "Ask HN：学习是浪费时间吗？",
-      "title_orig": "Ask HN: Is Learning a Waste of Time?",
-      "summary_cn": "讨论学习是否浪费时间。",
-      "url": "https://news.ycombinator.com/item?id=50797973",
+      "title_cn": null,
+      "title_orig": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "summary_cn": null,
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-08 01:37",
+      "published_at": "2026-12-08 22:48",
       "score": 68.0,
       "confidence": "实际热度",
       "reasons": {
@@ -228,7 +176,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 243 赞/245 评论；6.4 小时前；1 个独立信源",
+      "note": "HN 602 赞/454 评论；9.2 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -237,14 +185,14 @@
       "next_action": null
     },
     {
-      "title_cn": "小小善举比你想象中更重要（2023）",
-      "title_orig": "Small acts of kindness matter more than you think (2023)",
-      "summary_cn": "微小善举的重要性比你想象的更大（2023）。",
-      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "title_cn": null,
+      "title_orig": "State of AI, 2026",
+      "summary_cn": null,
+      "url": "https://openrouter.ai/state-of-ai/2026",
       "source": "hackernews",
       "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-08 00:44",
+      "category": "AI",
+      "published_at": "2026-12-09 01:00",
       "score": 68.0,
       "confidence": "实际热度",
       "reasons": {
@@ -254,7 +202,59 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 258 赞/158 评论；7.3 小时前；1 个独立信源",
+      "note": "HN 269 赞/107 评论；7.0 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": null,
+      "title_orig": "Life has seven secrets but I can only remember one at a time",
+      "summary_cn": null,
+      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-09 00:36",
+      "score": 68.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 20.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 173 赞/58 评论；7.4 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": null,
+      "title_orig": "Ask HN: I'm burned out",
+      "summary_cn": null,
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-08 22:25",
+      "score": 68.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 20.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 580 赞/309 评论；9.6 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -401,9 +401,9 @@
     }
   ],
   "stats": {
-    "last_ok": "2026-12-08 08:00",
+    "last_ok": "2026-12-09 08:01",
     "success_rate": 1.0,
-    "runs_total": 61,
+    "runs_total": 62,
     "hot_count": 10,
     "opp_count": 5
   },
@@ -413,8 +413,8 @@
       "display_name": "GitHub Star 增速",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-07T23:59:30.060066+00:00",
-      "items_collected": 258,
+      "last_success_at": "2026-12-08T23:59:33.040406+00:00",
+      "items_collected": 259,
       "last_error": null
     },
     {
@@ -422,8 +422,8 @@
       "display_name": "GitHub Trending",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-07T23:59:22.610890+00:00",
-      "items_collected": 156,
+      "last_success_at": "2026-12-08T23:59:21.471843+00:00",
+      "items_collected": 166,
       "last_error": null
     },
     {
@@ -431,8 +431,8 @@
       "display_name": "GitHub Trending 分语言",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-07T23:59:34.329493+00:00",
-      "items_collected": 364,
+      "last_success_at": "2026-12-08T23:59:42.389560+00:00",
+      "items_collected": 375,
       "last_error": null
     },
     {
@@ -440,8 +440,8 @@
       "display_name": "Google DeepMind",
       "url": "https://deepmind.google/",
       "status": "ok",
-      "last_success_at": "2026-12-08T00:00:36.791173+00:00",
-      "items_collected": 38,
+      "last_success_at": "2026-12-09T00:01:23.319285+00:00",
+      "items_collected": 39,
       "last_error": null
     },
     {
@@ -449,8 +449,8 @@
       "display_name": "Google Trends",
       "url": "https://trends.google.com/trends/",
       "status": "ok",
-      "last_success_at": "2026-12-08T00:00:39.297699+00:00",
-      "items_collected": 589,
+      "last_success_at": "2026-12-09T00:01:25.133093+00:00",
+      "items_collected": 599,
       "last_error": null
     },
     {
@@ -458,8 +458,8 @@
       "display_name": "Hacker News",
       "url": "https://news.ycombinator.com/",
       "status": "ok",
-      "last_success_at": "2026-12-08T00:00:13.819251+00:00",
-      "items_collected": 1611,
+      "last_success_at": "2026-12-09T00:00:56.432810+00:00",
+      "items_collected": 1640,
       "last_error": null
     },
     {
@@ -467,8 +467,8 @@
       "display_name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "status": "ok",
-      "last_success_at": "2026-12-08T00:00:20.251271+00:00",
-      "items_collected": 103,
+      "last_success_at": "2026-12-09T00:01:08.602515+00:00",
+      "items_collected": 105,
       "last_error": null
     },
     {
@@ -476,8 +476,8 @@
       "display_name": "OpenAI News",
       "url": "https://openai.com/news/",
       "status": "ok",
-      "last_success_at": "2026-12-08T00:00:17.666180+00:00",
-      "items_collected": 173,
+      "last_success_at": "2026-12-09T00:01:03.174027+00:00",
+      "items_collected": 176,
       "last_error": null
     },
     {
@@ -485,8 +485,8 @@
       "display_name": "Product Hunt",
       "url": "https://www.producthunt.com/",
       "status": "ok",
-      "last_success_at": "2026-12-08T00:00:15.511790+00:00",
-      "items_collected": 1099,
+      "last_success_at": "2026-12-09T00:01:01.138353+00:00",
+      "items_collected": 1119,
       "last_error": null
     },
     {
@@ -503,8 +503,8 @@
       "display_name": "SEC EDGAR",
       "url": "https://www.sec.gov/edgar/search/",
       "status": "ok",
-      "last_success_at": "2026-12-08T00:00:34.849936+00:00",
-      "items_collected": 1480,
+      "last_success_at": "2026-12-09T00:01:17.458260+00:00",
+      "items_collected": 1520,
       "last_error": null
     },
     {
@@ -512,12 +512,19 @@
       "display_name": "TechCrunch",
       "url": "https://techcrunch.com/",
       "status": "ok",
-      "last_success_at": "2026-12-08T00:00:21.772473+00:00",
-      "items_collected": 787,
+      "last_success_at": "2026-12-09T00:01:10.289928+00:00",
+      "items_collected": 807,
       "last_error": null
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-09 07:59",
+      "status": "success",
+      "new_items": 167,
+      "deduped_count": 108,
+      "failed_sources": []
+    },
     {
       "started_at": "2026-12-08 07:59",
       "status": "success",
@@ -579,13 +586,6 @@
       "status": "success",
       "new_items": 158,
       "deduped_count": 113,
-      "failed_sources": []
-    },
-    {
-      "started_at": "2026-11-30 00:55",
-      "status": "success",
-      "new_items": 87,
-      "deduped_count": 184,
       "failed_sources": []
     }
   ]
