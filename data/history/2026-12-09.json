@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T00:19:18.167352+00:00",
+  "generated_at": "2026-12-09T00:25:16.186693+00:00",
   "date": "2026-12-09",
   "hot": [
     {
-      "title_cn": null,
+      "title_cn": "爱荷华州铅爆炸事件之后",
       "title_orig": "After the Lead Detonation in Iowa",
-      "summary_cn": null,
+      "summary_cn": "原文标题提及爱荷华州发生铅爆炸事件后的情况，未提供更多细节。",
       "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -55,9 +55,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "Vega",
       "title_orig": "Vega",
-      "summary_cn": null,
+      "summary_cn": "原文仅给出标题“Vega”，未提供可转述的具体内容。",
       "url": "https://www.nianticspatial.com/blog/vega",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -401,9 +401,9 @@
     }
   ],
   "stats": {
-    "last_ok": "2026-12-09 08:15",
+    "last_ok": "2026-12-09 08:22",
     "success_rate": 1.0,
-    "runs_total": 63,
+    "runs_total": 64,
     "hot_count": 10,
     "opp_count": 5
   },
@@ -413,7 +413,7 @@
       "display_name": "GitHub Star 增速",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:14:43.334365+00:00",
+      "last_success_at": "2026-12-09T00:21:00.349954+00:00",
       "items_collected": 261,
       "last_error": null
     },
@@ -422,7 +422,7 @@
       "display_name": "GitHub Trending",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:14:35.861024+00:00",
+      "last_success_at": "2026-12-09T00:20:52.322253+00:00",
       "items_collected": 166,
       "last_error": null
     },
@@ -431,7 +431,7 @@
       "display_name": "GitHub Trending 分语言",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:14:48.101861+00:00",
+      "last_success_at": "2026-12-09T00:21:04.824686+00:00",
       "items_collected": 375,
       "last_error": null
     },
@@ -440,7 +440,7 @@
       "display_name": "Google DeepMind",
       "url": "https://deepmind.google/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:15:45.744787+00:00",
+      "last_success_at": "2026-12-09T00:22:07.032840+00:00",
       "items_collected": 39,
       "last_error": null
     },
@@ -449,8 +449,8 @@
       "display_name": "Google Trends",
       "url": "https://trends.google.com/trends/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:15:47.348275+00:00",
-      "items_collected": 607,
+      "last_success_at": "2026-12-09T00:22:08.971407+00:00",
+      "items_collected": 608,
       "last_error": null
     },
     {
@@ -458,8 +458,8 @@
       "display_name": "Hacker News",
       "url": "https://news.ycombinator.com/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:15:31.608108+00:00",
-      "items_collected": 1641,
+      "last_success_at": "2026-12-09T00:21:50.570989+00:00",
+      "items_collected": 1643,
       "last_error": null
     },
     {
@@ -467,7 +467,7 @@
       "display_name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:15:37.565611+00:00",
+      "last_success_at": "2026-12-09T00:21:56.967504+00:00",
       "items_collected": 105,
       "last_error": null
     },
@@ -476,7 +476,7 @@
       "display_name": "OpenAI News",
       "url": "https://openai.com/news/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:15:35.241108+00:00",
+      "last_success_at": "2026-12-09T00:21:55.061653+00:00",
       "items_collected": 176,
       "last_error": null
     },
@@ -485,7 +485,7 @@
       "display_name": "Product Hunt",
       "url": "https://www.producthunt.com/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:15:33.060458+00:00",
+      "last_success_at": "2026-12-09T00:21:52.312051+00:00",
       "items_collected": 1119,
       "last_error": null
     },
@@ -503,7 +503,7 @@
       "display_name": "SEC EDGAR",
       "url": "https://www.sec.gov/edgar/search/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:15:43.824328+00:00",
+      "last_success_at": "2026-12-09T00:22:05.165402+00:00",
       "items_collected": 1520,
       "last_error": null
     },
@@ -512,12 +512,19 @@
       "display_name": "TechCrunch",
       "url": "https://techcrunch.com/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:15:39.287153+00:00",
+      "last_success_at": "2026-12-09T00:21:58.906945+00:00",
       "items_collected": 807,
       "last_error": null
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-09 08:20",
+      "status": "success",
+      "new_items": 3,
+      "deduped_count": 272,
+      "failed_sources": []
+    },
     {
       "started_at": "2026-12-09 08:14",
       "status": "success",
@@ -579,13 +586,6 @@
       "status": "success",
       "new_items": 155,
       "deduped_count": 116,
-      "failed_sources": []
-    },
-    {
-      "started_at": "2026-12-03 07:59",
-      "status": "success",
-      "new_items": 146,
-      "deduped_count": 124,
       "failed_sources": []
     }
   ]
