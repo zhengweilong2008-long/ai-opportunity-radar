@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:25:16.186693+00:00",
+  "generated_at": "2026-12-09T00:28:58.789790+00:00",
   "date": "2026-12-09",
   "hot": [
     {
@@ -29,9 +29,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "加密的呐喊：限制LLM用于密码学研究并不可取",
       "title_orig": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary_cn": null,
+      "summary_cn": "文章认为，限制大语言模型在密码学研究中的使用是不合理的做法。",
       "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -107,9 +107,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "我为何担忧超人AI的说服力",
       "title_orig": "Why I worry about superhuman AI persuasion",
-      "summary_cn": null,
+      "summary_cn": "作者阐述对具备超人说服能力的AI的担忧。",
       "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -133,9 +133,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "Nano Banana 3",
       "title_orig": "Nano Banana 3",
-      "summary_cn": null,
+      "summary_cn": "标题为“Nano Banana 3”的资讯，原文未提供摘要内容。",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -159,9 +159,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "评唐纳德·克努特讲座《Claude与计算机程序设计艺术》",
       "title_orig": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary_cn": null,
+      "summary_cn": "文章围绕唐纳德·克努特的讲座《Claude与计算机程序设计艺术》展开讨论。",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -185,9 +185,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "2026年人工智能现状",
       "title_orig": "State of AI, 2026",
-      "summary_cn": null,
+      "summary_cn": "文章介绍2026年人工智能领域的发展现状。",
       "url": "https://openrouter.ai/state-of-ai/2026",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -211,9 +211,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "生命有七个秘密，我一次只能记住一个",
       "title_orig": "Life has seven secrets but I can only remember one at a time",
-      "summary_cn": null,
+      "summary_cn": "文章以“生命有七个秘密，我一次只能记住一个”为题展开叙述。",
       "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -237,9 +237,9 @@
       "next_action": null
     },
     {
-      "title_cn": null,
+      "title_cn": "Ask HN：我职业倦怠了",
       "title_orig": "Ask HN: I'm burned out",
-      "summary_cn": null,
+      "summary_cn": "一位用户在Hacker News上发帖，表示自己陷入职业倦怠，寻求社区交流与建议。",
       "url": "https://news.ycombinator.com/item?id=50808749",
       "source": "hackernews",
       "source_display": "Hacker News",
@@ -401,9 +401,9 @@
     }
   ],
   "stats": {
-    "last_ok": "2026-12-09 08:22",
+    "last_ok": "2026-12-09 08:27",
     "success_rate": 1.0,
-    "runs_total": 64,
+    "runs_total": 65,
     "hot_count": 10,
     "opp_count": 5
   },
@@ -413,7 +413,7 @@
       "display_name": "GitHub Star 增速",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:21:00.349954+00:00",
+      "last_success_at": "2026-12-09T00:26:38.650147+00:00",
       "items_collected": 261,
       "last_error": null
     },
@@ -422,7 +422,7 @@
       "display_name": "GitHub Trending",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:20:52.322253+00:00",
+      "last_success_at": "2026-12-09T00:26:30.913968+00:00",
       "items_collected": 166,
       "last_error": null
     },
@@ -431,7 +431,7 @@
       "display_name": "GitHub Trending 分语言",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:21:04.824686+00:00",
+      "last_success_at": "2026-12-09T00:26:44.445109+00:00",
       "items_collected": 375,
       "last_error": null
     },
@@ -440,7 +440,7 @@
       "display_name": "Google DeepMind",
       "url": "https://deepmind.google/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:22:07.032840+00:00",
+      "last_success_at": "2026-12-09T00:27:45.558760+00:00",
       "items_collected": 39,
       "last_error": null
     },
@@ -449,8 +449,8 @@
       "display_name": "Google Trends",
       "url": "https://trends.google.com/trends/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:22:08.971407+00:00",
-      "items_collected": 608,
+      "last_success_at": "2026-12-09T00:27:47.309096+00:00",
+      "items_collected": 614,
       "last_error": null
     },
     {
@@ -458,8 +458,8 @@
       "display_name": "Hacker News",
       "url": "https://news.ycombinator.com/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:21:50.570989+00:00",
-      "items_collected": 1643,
+      "last_success_at": "2026-12-09T00:27:30.671107+00:00",
+      "items_collected": 1644,
       "last_error": null
     },
     {
@@ -467,7 +467,7 @@
       "display_name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:21:56.967504+00:00",
+      "last_success_at": "2026-12-09T00:27:36.815481+00:00",
       "items_collected": 105,
       "last_error": null
     },
@@ -476,7 +476,7 @@
       "display_name": "OpenAI News",
       "url": "https://openai.com/news/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:21:55.061653+00:00",
+      "last_success_at": "2026-12-09T00:27:34.576762+00:00",
       "items_collected": 176,
       "last_error": null
     },
@@ -485,7 +485,7 @@
       "display_name": "Product Hunt",
       "url": "https://www.producthunt.com/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:21:52.312051+00:00",
+      "last_success_at": "2026-12-09T00:27:32.479628+00:00",
       "items_collected": 1119,
       "last_error": null
     },
@@ -503,7 +503,7 @@
       "display_name": "SEC EDGAR",
       "url": "https://www.sec.gov/edgar/search/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:22:05.165402+00:00",
+      "last_success_at": "2026-12-09T00:27:43.569082+00:00",
       "items_collected": 1520,
       "last_error": null
     },
@@ -512,12 +512,19 @@
       "display_name": "TechCrunch",
       "url": "https://techcrunch.com/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:21:58.906945+00:00",
+      "last_success_at": "2026-12-09T00:27:38.702751+00:00",
       "items_collected": 807,
       "last_error": null
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-09 08:26",
+      "status": "success",
+      "new_items": 7,
+      "deduped_count": 269,
+      "failed_sources": []
+    },
     {
       "started_at": "2026-12-09 08:20",
       "status": "success",
@@ -579,13 +586,6 @@
       "status": "success",
       "new_items": 142,
       "deduped_count": 129,
-      "failed_sources": []
-    },
-    {
-      "started_at": "2026-12-04 07:59",
-      "status": "success",
-      "new_items": 155,
-      "deduped_count": 116,
       "failed_sources": []
     }
   ]
