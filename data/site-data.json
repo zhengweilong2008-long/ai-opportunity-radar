@@ -1,42 +1,16 @@
 {
-  "generated_at": "2026-12-09T00:28:58.789790+00:00",
-  "date": "2026-12-09",
+  "generated_at": "2026-12-10T00:03:48.857081+00:00",
+  "date": "2026-12-10",
   "hot": [
     {
-      "title_cn": "爱荷华州铅爆炸事件之后",
-      "title_orig": "After the Lead Detonation in Iowa",
-      "summary_cn": "原文标题提及爱荷华州发生铅爆炸事件后的情况，未提供更多细节。",
-      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-09 04:58",
-      "score": 73.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 30.0,
-        "时效性": 25.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 230 赞/122 评论；3.1 小时前；1 个独立信源",
-      "opp_type": null,
-      "cost_range": null,
-      "monetization": null,
-      "mvp_plan": null,
-      "risks": null,
-      "next_action": null
-    },
-    {
-      "title_cn": "加密的呐喊：限制LLM用于密码学研究并不可取",
-      "title_orig": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary_cn": "文章认为，限制大语言模型在密码学研究中的使用是不合理的做法。",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "title_cn": null,
+      "title_orig": "After Oakland installed classroom air purifiers, kids missed less school",
+      "summary_cn": null,
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "AI",
-      "published_at": "2026-12-09 03:57",
+      "published_at": "2026-12-10 05:16",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -46,33 +20,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 136 赞/41 评论；4.1 小时前；1 个独立信源",
-      "opp_type": null,
-      "cost_range": null,
-      "monetization": null,
-      "mvp_plan": null,
-      "risks": null,
-      "next_action": null
-    },
-    {
-      "title_cn": "Vega",
-      "title_orig": "Vega",
-      "summary_cn": "原文仅给出标题“Vega”，未提供可转述的具体内容。",
-      "url": "https://www.nianticspatial.com/blog/vega",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-09 03:19",
-      "score": 73.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 30.0,
-        "时效性": 25.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 245 赞/54 评论；4.7 小时前；1 个独立信源",
+      "note": "HN 221 赞/110 评论；2.7 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -82,13 +30,13 @@
     },
     {
       "title_cn": null,
-      "title_orig": "What are OnlyFans creators really selling?",
+      "title_orig": "The internet needs new locks. Don't let NSA pick them",
       "summary_cn": null,
-      "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-09 04:38",
+      "published_at": "2026-12-10 02:16",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -98,7 +46,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 45 赞/76 评论；3.4 小时前；1 个独立信源",
+      "note": "HN 629 赞/205 评论；5.7 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -107,14 +55,14 @@
       "next_action": null
     },
     {
-      "title_cn": "我为何担忧超人AI的说服力",
-      "title_orig": "Why I worry about superhuman AI persuasion",
-      "summary_cn": "作者阐述对具备超人说服能力的AI的担忧。",
-      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+      "title_cn": null,
+      "title_orig": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "summary_cn": null,
+      "url": "https://olo-desktop.com/",
       "source": "hackernews",
       "source_display": "Hacker News",
-      "category": "AI",
-      "published_at": "2026-12-09 03:15",
+      "category": "科技",
+      "published_at": "2026-12-10 05:29",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -124,7 +72,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 43 赞/65 评论；4.8 小时前；1 个独立信源",
+      "note": "HN 134 赞/87 评论；2.5 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -133,76 +81,24 @@
       "next_action": null
     },
     {
-      "title_cn": "Nano Banana 3",
-      "title_orig": "Nano Banana 3",
-      "summary_cn": "标题为“Nano Banana 3”的资讯，原文未提供摘要内容。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-09 01:03",
-      "score": 68.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 30.0,
-        "时效性": 20.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 773 赞/383 评论；7.0 小时前；1 个独立信源",
-      "opp_type": null,
-      "cost_range": null,
-      "monetization": null,
-      "mvp_plan": null,
-      "risks": null,
-      "next_action": null
-    },
-    {
-      "title_cn": "评唐纳德·克努特讲座《Claude与计算机程序设计艺术》",
-      "title_orig": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "summary_cn": "文章围绕唐纳德·克努特的讲座《Claude与计算机程序设计艺术》展开讨论。",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-08 22:48",
-      "score": 68.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 30.0,
-        "时效性": 20.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 602 赞/454 评论；9.2 小时前；1 个独立信源",
-      "opp_type": null,
-      "cost_range": null,
-      "monetization": null,
-      "mvp_plan": null,
-      "risks": null,
-      "next_action": null
-    },
-    {
-      "title_cn": "2026年人工智能现状",
-      "title_orig": "State of AI, 2026",
-      "summary_cn": "文章介绍2026年人工智能领域的发展现状。",
-      "url": "https://openrouter.ai/state-of-ai/2026",
+      "title_cn": null,
+      "title_orig": "How much water and electricity does AI use?",
+      "summary_cn": null,
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "AI",
-      "published_at": "2026-12-09 01:00",
-      "score": 68.0,
+      "published_at": "2026-12-10 05:02",
+      "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
         "互动数据": 30.0,
-        "时效性": 20.0,
+        "时效性": 25.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 269 赞/107 评论；7.0 小时前；1 个独立信源",
+      "note": "HN 120 赞/153 评论；3.0 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -211,24 +107,24 @@
       "next_action": null
     },
     {
-      "title_cn": "生命有七个秘密，我一次只能记住一个",
-      "title_orig": "Life has seven secrets but I can only remember one at a time",
-      "summary_cn": "文章以“生命有七个秘密，我一次只能记住一个”为题展开叙述。",
-      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "title_cn": null,
+      "title_orig": "GPUI Has Its Own Repository",
+      "summary_cn": null,
+      "url": "https://zed.dev/blog/gpui-own-repository",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-09 00:36",
-      "score": 68.0,
+      "published_at": "2026-12-10 03:05",
+      "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
         "互动数据": 30.0,
-        "时效性": 20.0,
+        "时效性": 25.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 173 赞/58 评论；7.4 小时前；1 个独立信源",
+      "note": "HN 113 赞/22 评论；4.9 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -237,24 +133,128 @@
       "next_action": null
     },
     {
-      "title_cn": "Ask HN：我职业倦怠了",
-      "title_orig": "Ask HN: I'm burned out",
-      "summary_cn": "一位用户在Hacker News上发帖，表示自己陷入职业倦怠，寻求社区交流与建议。",
-      "url": "https://news.ycombinator.com/item?id=50808749",
+      "title_cn": null,
+      "title_orig": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "summary_cn": null,
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-08 22:25",
-      "score": 68.0,
+      "published_at": "2026-12-10 03:55",
+      "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
         "互动数据": 30.0,
-        "时效性": 20.0,
+        "时效性": 25.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 580 赞/309 评论；9.6 小时前；1 个独立信源",
+      "note": "HN 321 赞/99 评论；4.1 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": null,
+      "title_orig": "Proofs for Free",
+      "summary_cn": null,
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-10 02:22",
+      "score": 73.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 146 赞/42 评论；5.6 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": null,
+      "title_orig": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "summary_cn": null,
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-10 02:43",
+      "score": 73.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 503 赞/241 评论；5.3 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": null,
+      "title_orig": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "summary_cn": null,
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-10 05:12",
+      "score": 73.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 118 赞/28 评论；2.8 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": null,
+      "title_orig": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "summary_cn": null,
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-10 02:24",
+      "score": 73.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 271 赞/96 评论；5.6 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -401,9 +401,9 @@
     }
   ],
   "stats": {
-    "last_ok": "2026-12-09 08:27",
+    "last_ok": "2026-12-10 08:00",
     "success_rate": 1.0,
-    "runs_total": 65,
+    "runs_total": 66,
     "hot_count": 10,
     "opp_count": 5
   },
@@ -413,8 +413,8 @@
       "display_name": "GitHub Star 增速",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:26:38.650147+00:00",
-      "items_collected": 261,
+      "last_success_at": "2026-12-09T23:59:33.562769+00:00",
+      "items_collected": 263,
       "last_error": null
     },
     {
@@ -422,8 +422,8 @@
       "display_name": "GitHub Trending",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:26:30.913968+00:00",
-      "items_collected": 166,
+      "last_success_at": "2026-12-09T23:59:25.828964+00:00",
+      "items_collected": 168,
       "last_error": null
     },
     {
@@ -431,8 +431,8 @@
       "display_name": "GitHub Trending 分语言",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:26:44.445109+00:00",
-      "items_collected": 375,
+      "last_success_at": "2026-12-09T23:59:37.779197+00:00",
+      "items_collected": 382,
       "last_error": null
     },
     {
@@ -440,7 +440,7 @@
       "display_name": "Google DeepMind",
       "url": "https://deepmind.google/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:27:45.558760+00:00",
+      "last_success_at": "2026-12-10T00:00:33.462277+00:00",
       "items_collected": 39,
       "last_error": null
     },
@@ -449,8 +449,8 @@
       "display_name": "Google Trends",
       "url": "https://trends.google.com/trends/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:27:47.309096+00:00",
-      "items_collected": 614,
+      "last_success_at": "2026-12-10T00:00:35.195344+00:00",
+      "items_collected": 624,
       "last_error": null
     },
     {
@@ -458,8 +458,8 @@
       "display_name": "Hacker News",
       "url": "https://news.ycombinator.com/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:27:30.671107+00:00",
-      "items_collected": 1644,
+      "last_success_at": "2026-12-10T00:00:19.986755+00:00",
+      "items_collected": 1674,
       "last_error": null
     },
     {
@@ -467,8 +467,8 @@
       "display_name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:27:36.815481+00:00",
-      "items_collected": 105,
+      "last_success_at": "2026-12-10T00:00:26.176728+00:00",
+      "items_collected": 108,
       "last_error": null
     },
     {
@@ -476,8 +476,8 @@
       "display_name": "OpenAI News",
       "url": "https://openai.com/news/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:27:34.576762+00:00",
-      "items_collected": 176,
+      "last_success_at": "2026-12-10T00:00:23.810304+00:00",
+      "items_collected": 179,
       "last_error": null
     },
     {
@@ -485,8 +485,8 @@
       "display_name": "Product Hunt",
       "url": "https://www.producthunt.com/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:27:32.479628+00:00",
-      "items_collected": 1119,
+      "last_success_at": "2026-12-10T00:00:21.659768+00:00",
+      "items_collected": 1139,
       "last_error": null
     },
     {
@@ -503,8 +503,8 @@
       "display_name": "SEC EDGAR",
       "url": "https://www.sec.gov/edgar/search/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:27:43.569082+00:00",
-      "items_collected": 1520,
+      "last_success_at": "2026-12-10T00:00:31.624557+00:00",
+      "items_collected": 1560,
       "last_error": null
     },
     {
@@ -512,12 +512,19 @@
       "display_name": "TechCrunch",
       "url": "https://techcrunch.com/",
       "status": "ok",
-      "last_success_at": "2026-12-09T00:27:38.702751+00:00",
-      "items_collected": 807,
+      "last_success_at": "2026-12-10T00:00:27.957886+00:00",
+      "items_collected": 827,
       "last_error": null
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-10 07:59",
+      "status": "success",
+      "new_items": 157,
+      "deduped_count": 111,
+      "failed_sources": []
+    },
     {
       "started_at": "2026-12-09 08:26",
       "status": "success",
@@ -579,13 +586,6 @@
       "status": "running",
       "new_items": 0,
       "deduped_count": 0,
-      "failed_sources": []
-    },
-    {
-      "started_at": "2026-12-05 07:59",
-      "status": "success",
-      "new_items": 142,
-      "deduped_count": 129,
       "failed_sources": []
     }
   ]
