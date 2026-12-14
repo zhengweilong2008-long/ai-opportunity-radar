@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-13T00:01:13.231609+00:00",
-  "date": "2026-12-13",
+  "generated_at": "2026-12-14T00:01:59.988486+00:00",
+  "date": "2026-12-14",
   "hot": [
     {
-      "title_cn": "我在阿尔茨海默病论文中发现重复使用的图像",
-      "title_orig": "I found re-used images in Alzheimer's papers",
-      "summary_cn": "作者称在阿尔茨海默病相关论文里发现了被重复使用的图像。",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "title_cn": "M4 Mac 版 Linux 支持 Vulkan 1.4，M5 即将发布",
+      "title_orig": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "summary_cn": "Linux 现可在 M4 Mac 上运行并支持 Vulkan 1.4，M5 发布临近，Gravity Linux 也已发布。",
+      "url": "https://gravitylinux.org/blog/m4-release/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-13 05:44",
+      "published_at": "2026-12-14 03:39",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -20,7 +20,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 192 赞/90 评论；2.3 小时前；1 个独立信源",
+      "note": "HN 284 赞/135 评论；4.4 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -29,14 +29,14 @@
       "next_action": null
     },
     {
-      "title_cn": "abc猜想（PDF）",
-      "title_orig": "The abc conjecture [pdf]",
-      "summary_cn": "一篇关于abc猜想的PDF资料。",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "title_cn": "Ask HN：你最近在做什么？（2026 年 12 月）",
+      "title_orig": "Ask HN: What are you working on? (December 2026)",
+      "summary_cn": "Hacker News 发起 2026 年 12 月讨论，邀请用户分享各自正在进行的项目。",
+      "url": "https://news.ycombinator.com/item?id=50880426",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-13 02:11",
+      "published_at": "2026-12-14 03:58",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -46,7 +46,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 453 赞/442 评论；5.8 小时前；1 个独立信源",
+      "note": "HN 118 赞/431 评论；4.0 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -55,14 +55,14 @@
       "next_action": null
     },
     {
-      "title_cn": "猫咪撸猫模拟器",
-      "title_orig": "Cat Petting Simulator",
-      "summary_cn": "一个模拟抚摸猫咪的互动项目，让用户体验撸猫的乐趣。",
-      "url": "https://pet-the-cat.pages.dev/",
+      "title_cn": "一加平板 2 Pro 成功运行原生 macOS",
+      "title_orig": "Native macOS on OnePlus Pad 2 Pro",
+      "summary_cn": "有人在 OnePlus Pad 2 Pro 平板上实现了原生 macOS 运行。",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-13 04:19",
+      "published_at": "2026-12-14 05:00",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -72,7 +72,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 59 赞/33 评论；3.7 小时前；1 个独立信源",
+      "note": "HN 76 赞/33 评论；3.0 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -81,14 +81,14 @@
       "next_action": null
     },
     {
-      "title_cn": "OpenAI据称营收增长大幅放缓",
-      "title_orig": "OpenAI reportedly sees major revenue slowdown",
-      "summary_cn": "有报道称OpenAI的营收增长出现明显放缓，引发外界关注。",
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "title_cn": "Google Fi 新增 Verizon 作为第二家 5G 网络",
+      "title_orig": "Google Fi adds Verizon as a second 5G network",
+      "summary_cn": "Google Fi 宣布将 Verizon 纳入其 5G 网络，成为第二家合作运营商。",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
       "source": "hackernews",
       "source_display": "Hacker News",
-      "category": "AI",
-      "published_at": "2026-12-13 05:00",
+      "category": "科技",
+      "published_at": "2026-12-14 02:56",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -98,7 +98,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 74 赞/39 评论；3.0 小时前；1 个独立信源",
+      "note": "HN 144 赞/101 评论；5.1 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -107,24 +107,24 @@
       "next_action": null
     },
     {
-      "title_cn": "Show HN：通过写入传感器I²C总线修复宜家空气监测器",
-      "title_orig": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
-      "summary_cn": "开发者通过向传感器I²C总线写入数据，破解并修复了宜家被锁定的空气监测器。",
-      "url": "https://github.com/tuct/alpstuga-esphome",
+      "title_cn": "AI每15天写出相当于整个公共互联网的内容",
+      "title_orig": "AI is writing the equivalent of the public internet every 15 days",
+      "summary_cn": "有观点称，AI每15天生成的内容量相当于整个公共互联网的规模。",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
       "source": "hackernews",
       "source_display": "Hacker News",
-      "category": "AI",
-      "published_at": "2026-12-13 02:35",
-      "score": 70.6,
+      "category": "科技",
+      "published_at": "2026-12-14 03:06",
+      "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
-        "互动数据": 27.6,
+        "互动数据": 30.0,
         "时效性": 25.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 47 赞/16 评论；5.4 小时前；1 个独立信源",
+      "note": "HN 299 赞/218 评论；4.9 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -133,24 +133,24 @@
       "next_action": null
     },
     {
-      "title_cn": "Ask HN：老旧设备有多不安全？",
-      "title_orig": "Ask HN: How unsafe are old devices?",
-      "summary_cn": "Hacker News 社区讨论老旧设备的安全风险，探讨其隐患程度。",
-      "url": "https://news.ycombinator.com/item?id=50869932",
+      "title_cn": "《考虑龙虾》（2004）PDF",
+      "title_orig": "Consider the Lobster (2004) [pdf]",
+      "summary_cn": "一篇2004年的文章《Consider the Lobster》以PDF形式呈现。",
+      "url": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-13 05:36",
-      "score": 68.6,
+      "published_at": "2026-12-14 02:50",
+      "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
-        "互动数据": 25.6,
+        "互动数据": 30.0,
         "时效性": 25.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 30 赞/18 评论；2.4 小时前；1 个独立信源",
+      "note": "HN 102 赞/28 评论；5.2 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -159,14 +159,66 @@
       "next_action": null
     },
     {
-      "title_cn": "TableTop-Beamer：桌面桌游的大气投影映射",
-      "title_orig": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "summary_cn": "TableTop-Beamer为桌面桌游提供大气投影映射效果。",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "title_cn": "校验和胜出：2026年末六大文件系统对比",
+      "title_orig": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+      "summary_cn": "文章对比Btrfs、Bcachefs、OpenZFS、XFS、NTFS与ReFS在2026年末的表现。",
+      "url": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-13 01:02",
+      "published_at": "2026-12-14 04:14",
+      "score": 73.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 56 赞/49 评论；3.8 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": "全球Azure服务中断",
+      "title_orig": "Global Azure Outage",
+      "summary_cn": "微软Azure发生全球性服务中断事件。",
+      "url": "https://azure.status.microsoft/en-us/status",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-14 03:57",
+      "score": 73.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 142 赞/27 评论；4.1 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": "新服务器上的第一步",
+      "title_orig": "First steps on a new server",
+      "summary_cn": "一篇关于在新服务器上开始配置与上手操作的分享。",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-13 22:28",
       "score": 68.0,
       "confidence": "实际热度",
       "reasons": {
@@ -176,7 +228,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 246 赞/53 评论；7.0 小时前；1 个独立信源",
+      "note": "HN 363 赞/175 评论；9.5 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -185,14 +237,14 @@
       "next_action": null
     },
     {
-      "title_cn": "联发科AP驱动：WPA2/WPA3认证绕过、SAE密钥恢复、预认证DoS等",
-      "title_orig": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "summary_cn": "联发科AP驱动存在WPA2/WPA3认证绕过、SAE密钥恢复、预认证DoS等多个问题。",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "title_cn": "我用旧Echo Dot把家乡变成144平方公里开放世界",
+      "title_orig": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "summary_cn": "作者通过与一台旧Echo Dot对话，把家乡构建成144平方公里的开放世界。",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-13 01:42",
+      "published_at": "2026-12-13 22:14",
       "score": 68.0,
       "confidence": "实际热度",
       "reasons": {
@@ -202,59 +254,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 257 赞/64 评论；6.3 小时前；1 个独立信源",
-      "opp_type": null,
-      "cost_range": null,
-      "monetization": null,
-      "mvp_plan": null,
-      "risks": null,
-      "next_action": null
-    },
-    {
-      "title_cn": "Home Assistant 2026.12.2发布关键安全更新",
-      "title_orig": "Critical security update in Home Assistant 2026.12.2",
-      "summary_cn": "Home Assistant 2026.12.2版本包含一项关键安全更新。",
-      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-13 01:04",
-      "score": 68.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 30.0,
-        "时效性": 20.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 131 赞/117 评论；6.9 小时前；1 个独立信源",
-      "opp_type": null,
-      "cost_range": null,
-      "monetization": null,
-      "mvp_plan": null,
-      "risks": null,
-      "next_action": null
-    },
-    {
-      "title_cn": "Ask HN：你最喜欢的小众书籍有哪些？",
-      "title_orig": "Ask HN: What are your favorite niche books?",
-      "summary_cn": "Hacker News 社区发起讨论，邀请网友分享自己钟爱的小众书籍。",
-      "url": "https://news.ycombinator.com/item?id=50865757",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-12 22:19",
-      "score": 68.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 30.0,
-        "时效性": 20.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 199 赞/257 评论；9.7 小时前；1 个独立信源",
+      "note": "HN 282 赞/143 评论；9.8 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -319,26 +319,26 @@
       "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
     },
     {
-      "title_cn": "你的注意力值10万美元",
-      "title_orig": "Your Attention Costs $100k",
-      "summary_cn": "文章指出专注注意力极其宝贵，价值可达10万美元，提醒人们谨慎分配注意力资源。",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "title_cn": null,
+      "title_orig": "DeepSeek weighs $250B IPO, filing by February",
+      "summary_cn": null,
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
       "source": "hackernews",
       "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-05 18:41",
-      "score": 61.0,
+      "category": "投资",
+      "published_at": "2026-12-10 19:40",
+      "score": 58.0,
       "confidence": "实际热度",
       "reasons": {
         "真实需求证据": 20.0,
         "变现路径清晰度": 14.0,
         "低成本启动适配度": 8.0,
-        "趋势增长潜力": 9.0,
+        "趋势增长潜力": 6.0,
         "竞争与差异化": 5.0,
         "个人可执行性": 5.0
       },
       "note": "高互动（真实数据）；提及付费/API/订阅模式（待验证）；未明确低成本属性；规则评分，待人工复核",
-      "opp_type": "创业",
+      "opp_type": "投资",
       "cost_range": "预估 ¥0–2,000（主要是个人时间成本；域名/服务器等小额支出）",
       "monetization": "变现路径待验证：建议先阅读原文确认付费模式，再找 3–5 个潜在付费用户访谈。理论上的盈利空间不等于已验证收入。",
       "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
@@ -346,25 +346,25 @@
       "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
     },
     {
-      "title_cn": "CybeDefend开源：编码代理可运行的开源Snyk替代方案",
-      "title_orig": "CybeDefend Open Source: The open source Snyk alternative your coding agent runs",
-      "summary_cn": "CybeDefend现已开源，作为编码代理的安全审计技能，一条命令即可完成全面审计，AI扫描业务逻辑与访问漏洞并用测试证明，背后是可自托管的AppSec平台。",
-      "url": "https://www.producthunt.com/r/JIGCKAOJH3ND3H?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Opportunity+Radar+%28ID%3A+308519%29",
-      "source": "producthunt",
-      "source_display": "Product Hunt",
+      "title_cn": "OpenAI据称营收增长大幅放缓",
+      "title_orig": "OpenAI reportedly sees major revenue slowdown",
+      "summary_cn": "有报道称OpenAI的营收增长出现明显放缓，引发外界关注。",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "source": "hackernews",
+      "source_display": "Hacker News",
       "category": "AI",
-      "published_at": "2026-12-05 16:01",
-      "score": 61.0,
+      "published_at": "2026-12-13 05:00",
+      "score": 58.0,
       "confidence": "实际热度",
       "reasons": {
         "真实需求证据": 14.0,
-        "变现路径清晰度": 6.0,
-        "低成本启动适配度": 16.0,
+        "变现路径清晰度": 14.0,
+        "低成本启动适配度": 8.0,
         "趋势增长潜力": 12.0,
         "竞争与差异化": 5.0,
-        "个人可执行性": 8.0
+        "个人可执行性": 5.0
       },
-      "note": "中等互动（真实数据）；未提及明确付费模式；开源/个人项目属性，启动成本低；规则评分，待人工复核",
+      "note": "中等互动（真实数据）；提及付费/API/订阅模式（待验证）；未明确低成本属性；规则评分，待人工复核",
       "opp_type": "AI",
       "cost_range": "预估 ¥0–2,000（主要是个人时间成本；域名/服务器等小额支出）",
       "monetization": "变现路径待验证：建议先阅读原文确认付费模式，再找 3–5 个潜在付费用户访谈。理论上的盈利空间不等于已验证收入。",
@@ -373,25 +373,25 @@
       "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
     },
     {
-      "title_cn": "让开源模型成为数学家可靠的研究助手",
-      "title_orig": "Making open-source models reliable research assistants for mathematicians",
-      "summary_cn": "目标是让开源模型成为数学家可信赖的研究助手。",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "title_cn": null,
+      "title_orig": "A guide through civil court for people who show up alone",
+      "summary_cn": null,
+      "url": "https://free.law/justice-initiatives/litigant-portal/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-07 00:04",
-      "score": 61.0,
+      "published_at": "2026-12-13 12:08",
+      "score": 58.0,
       "confidence": "实际热度",
       "reasons": {
-        "真实需求证据": 20.0,
+        "真实需求证据": 14.0,
         "变现路径清晰度": 6.0,
         "低成本启动适配度": 16.0,
         "趋势增长潜力": 9.0,
         "竞争与差异化": 5.0,
-        "个人可执行性": 5.0
+        "个人可执行性": 8.0
       },
-      "note": "高互动（真实数据）；未提及明确付费模式；开源/个人项目属性，启动成本低；规则评分，待人工复核",
+      "note": "中等互动（真实数据）；未提及明确付费模式；开源/个人项目属性，启动成本低；规则评分，待人工复核",
       "opp_type": "创业",
       "cost_range": "预估 ¥0–2,000（主要是个人时间成本；域名/服务器等小额支出）",
       "monetization": "变现路径待验证：建议先阅读原文确认付费模式，再找 3–5 个潜在付费用户访谈。理论上的盈利空间不等于已验证收入。",
@@ -401,9 +401,9 @@
     }
   ],
   "stats": {
-    "last_ok": "2026-12-13 08:00",
+    "last_ok": "2026-12-14 08:00",
     "success_rate": 1.0,
-    "runs_total": 70,
+    "runs_total": 71,
     "hot_count": 10,
     "opp_count": 5
   },
@@ -413,8 +413,8 @@
       "display_name": "GitHub Star 增速",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-12T23:59:26.091411+00:00",
-      "items_collected": 279,
+      "last_success_at": "2026-12-13T23:59:27.061731+00:00",
+      "items_collected": 282,
       "last_error": null
     },
     {
@@ -422,8 +422,8 @@
       "display_name": "GitHub Trending",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-12T23:59:19.194964+00:00",
-      "items_collected": 177,
+      "last_success_at": "2026-12-13T23:59:19.921399+00:00",
+      "items_collected": 179,
       "last_error": null
     },
     {
@@ -431,8 +431,8 @@
       "display_name": "GitHub Trending 分语言",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-12T23:59:30.440196+00:00",
-      "items_collected": 406,
+      "last_success_at": "2026-12-13T23:59:32.025116+00:00",
+      "items_collected": 413,
       "last_error": null
     },
     {
@@ -440,7 +440,7 @@
       "display_name": "Google DeepMind",
       "url": "https://deepmind.google/",
       "status": "ok",
-      "last_success_at": "2026-12-13T00:00:26.124037+00:00",
+      "last_success_at": "2026-12-14T00:00:53.581910+00:00",
       "items_collected": 41,
       "last_error": null
     },
@@ -449,8 +449,8 @@
       "display_name": "Google Trends",
       "url": "https://trends.google.com/trends/",
       "status": "ok",
-      "last_success_at": "2026-12-13T00:00:27.665068+00:00",
-      "items_collected": 662,
+      "last_success_at": "2026-12-14T00:00:55.718911+00:00",
+      "items_collected": 672,
       "last_error": null
     },
     {
@@ -458,8 +458,8 @@
       "display_name": "Hacker News",
       "url": "https://news.ycombinator.com/",
       "status": "ok",
-      "last_success_at": "2026-12-13T00:00:12.152009+00:00",
-      "items_collected": 1763,
+      "last_success_at": "2026-12-14T00:00:16.843346+00:00",
+      "items_collected": 1791,
       "last_error": null
     },
     {
@@ -467,7 +467,7 @@
       "display_name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "status": "ok",
-      "last_success_at": "2026-12-13T00:00:17.435015+00:00",
+      "last_success_at": "2026-12-14T00:00:31.409026+00:00",
       "items_collected": 116,
       "last_error": null
     },
@@ -476,7 +476,7 @@
       "display_name": "OpenAI News",
       "url": "https://openai.com/news/",
       "status": "ok",
-      "last_success_at": "2026-12-13T00:00:15.479159+00:00",
+      "last_success_at": "2026-12-14T00:00:29.065242+00:00",
       "items_collected": 185,
       "last_error": null
     },
@@ -485,8 +485,8 @@
       "display_name": "Product Hunt",
       "url": "https://www.producthunt.com/",
       "status": "ok",
-      "last_success_at": "2026-12-13T00:00:13.522369+00:00",
-      "items_collected": 1199,
+      "last_success_at": "2026-12-14T00:00:26.767419+00:00",
+      "items_collected": 1219,
       "last_error": null
     },
     {
@@ -503,7 +503,7 @@
       "display_name": "SEC EDGAR",
       "url": "https://www.sec.gov/edgar/search/",
       "status": "ok",
-      "last_success_at": "2026-12-13T00:00:24.129858+00:00",
+      "last_success_at": "2026-12-14T00:00:51.650115+00:00",
       "items_collected": 1640,
       "last_error": null
     },
@@ -512,12 +512,19 @@
       "display_name": "TechCrunch",
       "url": "https://techcrunch.com/",
       "status": "ok",
-      "last_success_at": "2026-12-13T00:00:19.326991+00:00",
-      "items_collected": 866,
+      "last_success_at": "2026-12-14T00:00:33.208656+00:00",
+      "items_collected": 873,
       "last_error": null
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-14 07:59",
+      "status": "success",
+      "new_items": 97,
+      "deduped_count": 168,
+      "failed_sources": []
+    },
     {
       "started_at": "2026-12-13 07:59",
       "status": "success",
@@ -579,13 +586,6 @@
       "status": "running",
       "new_items": 0,
       "deduped_count": 0,
-      "failed_sources": []
-    },
-    {
-      "started_at": "2026-12-09 07:59",
-      "status": "success",
-      "new_items": 167,
-      "deduped_count": 108,
       "failed_sources": []
     }
   ]
