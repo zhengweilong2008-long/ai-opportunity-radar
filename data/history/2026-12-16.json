@@ -1,0 +1,592 @@
+{
+  "generated_at": "2026-12-16T00:00:59.188167+00:00",
+  "date": "2026-12-16",
+  "hot": [
+    {
+      "title_cn": "CVS强制处方App用健康信息训练AI并投广告",
+      "title_orig": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+      "summary_cn": "报道称CVS强制用户使用的处方App会利用健康信息训练AI并投放广告。",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "AI",
+      "published_at": "2026-12-16 04:48",
+      "score": 73.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 243 赞/79 评论；3.2 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": "OpenPilot发布1.0版本",
+      "title_orig": "OpenPilot 1.0",
+      "summary_cn": "开源辅助驾驶项目OpenPilot发布1.0版本。",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-16 03:14",
+      "score": 73.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 491 赞/180 评论；4.8 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": "Gemini Decision 2",
+      "title_orig": "Gemini Decision 2",
+      "summary_cn": "关于Gemini Decision 2的资讯，原文未提供更多细节。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "AI",
+      "published_at": "2026-12-16 06:07",
+      "score": 73.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 84 赞/34 评论；1.9 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": "Ask HN：Hacker News 是不是变慢了",
+      "title_orig": "Ask HN: Is Hacker News getting slower?",
+      "summary_cn": "Hacker News 网友发帖讨论该网站是否变慢，原文未提供更多细节。",
+      "url": "https://news.ycombinator.com/item?id=50910683",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-16 05:02",
+      "score": 73.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 157 赞/85 评论；3.0 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": "Ask HN：你在用同事“氛围编程”做的工具吗",
+      "title_orig": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "summary_cn": "Hacker News 网友发帖询问是否有人使用同事用“氛围编程”方式做出的工具，原文未提供更多细节。",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-16 02:02",
+      "score": 73.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 195 赞/191 评论；6.0 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": "Pwned Rewind",
+      "title_orig": "Pwned Rewind",
+      "summary_cn": "标题为“Pwned Rewind”的资讯条目，原文未提供摘要，暂无更多可转述的信息。",
+      "url": "https://rewind.haveibeenpwned.com/",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-16 03:52",
+      "score": 72.4,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 29.4,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 61 赞/20 评论；4.1 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": "研究者因苹果未回应公开iOS零日漏洞",
+      "title_orig": "Researcher releases iOS zero-day after no response from Apple",
+      "summary_cn": "一名研究者称在联系苹果未获回应后，公开了iOS零日漏洞。",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-16 00:03",
+      "score": 68.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 20.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 1645 赞/823 评论；8.0 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": "Show HN：Dedalus Machines，为EC2补上E",
+      "title_orig": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "summary_cn": "Dedalus Machines在Show HN亮相，主打为EC2补上“E”所代表的能力。",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-15 23:10",
+      "score": 68.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 20.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 76 赞/32 评论；8.8 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": "Ask HN：我该如何避免变得越来越迟钝",
+      "title_orig": "Ask HN: How do I stop getting dumber",
+      "summary_cn": "Hacker News 网友发帖提问，寻求避免思维或能力退化的方法，原文未提供更多细节。",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-15 23:26",
+      "score": 68.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 20.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 538 赞/395 评论；8.6 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": "Fibmalloc：号称最快的新型通用内存分配器",
+      "title_orig": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "summary_cn": "介绍名为 Fibmalloc 的新通用内存分配器，宣称是同类中最快的，原文未提供更多细节。",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-16 01:26",
+      "score": 68.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 20.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 133 赞/32 评论；6.6 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    }
+  ],
+  "opportunities": [
+    {
+      "title_cn": "GitHub Sponsors 对1000美元捐款收取1000美元费用",
+      "title_orig": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "summary_cn": "有用户反映，GitHub Sponsors 对一笔1000美元的捐款收取了1000美元的费用。",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-10 20:11",
+      "score": 69.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "真实需求证据": 20.0,
+        "变现路径清晰度": 14.0,
+        "低成本启动适配度": 16.0,
+        "趋势增长潜力": 9.0,
+        "竞争与差异化": 5.0,
+        "个人可执行性": 5.0
+      },
+      "note": "高互动（真实数据）；提及付费/API/订阅模式（待验证）；开源/个人项目属性，启动成本低；规则评分，待人工复核",
+      "opp_type": "创业",
+      "cost_range": "预估 ¥0–2,000（主要是个人时间成本；域名/服务器等小额支出）",
+      "monetization": "变现路径待验证：建议先阅读原文确认付费模式，再找 3–5 个潜在付费用户访谈。理论上的盈利空间不等于已验证收入。",
+      "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
+      "risks": "主要风险：需求真实性未验证；竞争格局未调研；热度不等于付费意愿。",
+      "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
+    },
+    {
+      "title_cn": "OpenFace：开源AI模型的永久存档项目",
+      "title_orig": "OpenFace – A permanent archive for open-source AI models",
+      "summary_cn": "OpenFace 项目旨在为开源AI模型提供永久存档。",
+      "url": "https://openface.co/",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "AI",
+      "published_at": "2026-12-11 16:57",
+      "score": 64.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "真实需求证据": 20.0,
+        "变现路径清晰度": 6.0,
+        "低成本启动适配度": 16.0,
+        "趋势增长潜力": 12.0,
+        "竞争与差异化": 5.0,
+        "个人可执行性": 5.0
+      },
+      "note": "高互动（真实数据）；未提及明确付费模式；开源/个人项目属性，启动成本低；规则评分，待人工复核",
+      "opp_type": "AI",
+      "cost_range": "预估 ¥0–2,000（主要是个人时间成本；域名/服务器等小额支出）",
+      "monetization": "变现路径待验证：建议先阅读原文确认付费模式，再找 3–5 个潜在付费用户访谈。理论上的盈利空间不等于已验证收入。",
+      "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
+      "risks": "主要风险：需求真实性未验证；竞争格局未调研；热度不等于付费意愿。",
+      "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
+    },
+    {
+      "title_cn": "DeepSeek 考虑 2500 亿美元 IPO，拟 2 月前递交申请",
+      "title_orig": "DeepSeek weighs $250B IPO, filing by February",
+      "summary_cn": "据报道，DeepSeek 正评估规模约 2500 亿美元的 IPO，计划在 2 月前提交上市申请文件。",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "投资",
+      "published_at": "2026-12-10 19:40",
+      "score": 58.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "真实需求证据": 20.0,
+        "变现路径清晰度": 14.0,
+        "低成本启动适配度": 8.0,
+        "趋势增长潜力": 6.0,
+        "竞争与差异化": 5.0,
+        "个人可执行性": 5.0
+      },
+      "note": "高互动（真实数据）；提及付费/API/订阅模式（待验证）；未明确低成本属性；规则评分，待人工复核",
+      "opp_type": "投资",
+      "cost_range": "预估 ¥0–2,000（主要是个人时间成本；域名/服务器等小额支出）",
+      "monetization": "变现路径待验证：建议先阅读原文确认付费模式，再找 3–5 个潜在付费用户访谈。理论上的盈利空间不等于已验证收入。",
+      "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
+      "risks": "主要风险：需求真实性未验证；竞争格局未调研；热度不等于付费意愿。",
+      "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
+    },
+    {
+      "title_cn": "OpenAI据称营收增长大幅放缓",
+      "title_orig": "OpenAI reportedly sees major revenue slowdown",
+      "summary_cn": "有报道称OpenAI的营收增长出现明显放缓，引发外界关注。",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "AI",
+      "published_at": "2026-12-13 05:00",
+      "score": 58.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "真实需求证据": 14.0,
+        "变现路径清晰度": 14.0,
+        "低成本启动适配度": 8.0,
+        "趋势增长潜力": 12.0,
+        "竞争与差异化": 5.0,
+        "个人可执行性": 5.0
+      },
+      "note": "中等互动（真实数据）；提及付费/API/订阅模式（待验证）；未明确低成本属性；规则评分，待人工复核",
+      "opp_type": "AI",
+      "cost_range": "预估 ¥0–2,000（主要是个人时间成本；域名/服务器等小额支出）",
+      "monetization": "变现路径待验证：建议先阅读原文确认付费模式，再找 3–5 个潜在付费用户访谈。理论上的盈利空间不等于已验证收入。",
+      "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
+      "risks": "主要风险：需求真实性未验证；竞争格局未调研；热度不等于付费意愿。",
+      "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
+    },
+    {
+      "title_cn": "独自出庭者民事诉讼指南",
+      "title_orig": "A guide through civil court for people who show up alone",
+      "summary_cn": "一份面向独自出庭、没有律师代理者的民事诉讼指南，介绍相关流程与注意事项。",
+      "url": "https://free.law/justice-initiatives/litigant-portal/",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-13 12:08",
+      "score": 58.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "真实需求证据": 14.0,
+        "变现路径清晰度": 6.0,
+        "低成本启动适配度": 16.0,
+        "趋势增长潜力": 9.0,
+        "竞争与差异化": 5.0,
+        "个人可执行性": 8.0
+      },
+      "note": "中等互动（真实数据）；未提及明确付费模式；开源/个人项目属性，启动成本低；规则评分，待人工复核",
+      "opp_type": "创业",
+      "cost_range": "预估 ¥0–2,000（主要是个人时间成本；域名/服务器等小额支出）",
+      "monetization": "变现路径待验证：建议先阅读原文确认付费模式，再找 3–5 个潜在付费用户访谈。理论上的盈利空间不等于已验证收入。",
+      "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
+      "risks": "主要风险：需求真实性未验证；竞争格局未调研；热度不等于付费意愿。",
+      "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
+    }
+  ],
+  "stats": {
+    "last_ok": "2026-12-16 08:00",
+    "success_rate": 1.0,
+    "runs_total": 73,
+    "hot_count": 10,
+    "opp_count": 5
+  },
+  "sources": [
+    {
+      "name": "github_stars_velocity",
+      "display_name": "GitHub Star 增速",
+      "url": "https://github.com/trending",
+      "status": "ok",
+      "last_success_at": "2026-12-15T23:59:24.781151+00:00",
+      "items_collected": 287,
+      "last_error": null
+    },
+    {
+      "name": "github_trending",
+      "display_name": "GitHub Trending",
+      "url": "https://github.com/trending",
+      "status": "ok",
+      "last_success_at": "2026-12-15T23:59:17.820081+00:00",
+      "items_collected": 185,
+      "last_error": null
+    },
+    {
+      "name": "github_trending_lang",
+      "display_name": "GitHub Trending 分语言",
+      "url": "https://github.com/trending",
+      "status": "ok",
+      "last_success_at": "2026-12-15T23:59:29.188211+00:00",
+      "items_collected": 423,
+      "last_error": null
+    },
+    {
+      "name": "deepmind",
+      "display_name": "Google DeepMind",
+      "url": "https://deepmind.google/",
+      "status": "ok",
+      "last_success_at": "2026-12-16T00:00:26.572602+00:00",
+      "items_collected": 44,
+      "last_error": null
+    },
+    {
+      "name": "google_trends",
+      "display_name": "Google Trends",
+      "url": "https://trends.google.com/trends/",
+      "status": "ok",
+      "last_success_at": "2026-12-16T00:00:28.541633+00:00",
+      "items_collected": 692,
+      "last_error": null
+    },
+    {
+      "name": "hackernews",
+      "display_name": "Hacker News",
+      "url": "https://news.ycombinator.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-16T00:00:10.765897+00:00",
+      "items_collected": 1851,
+      "last_error": null
+    },
+    {
+      "name": "hf_blog",
+      "display_name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "status": "ok",
+      "last_success_at": "2026-12-16T00:00:17.256650+00:00",
+      "items_collected": 122,
+      "last_error": null
+    },
+    {
+      "name": "openai_news",
+      "display_name": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "status": "ok",
+      "last_success_at": "2026-12-16T00:00:14.422166+00:00",
+      "items_collected": 196,
+      "last_error": null
+    },
+    {
+      "name": "producthunt",
+      "display_name": "Product Hunt",
+      "url": "https://www.producthunt.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-16T00:00:12.244273+00:00",
+      "items_collected": 1259,
+      "last_error": null
+    },
+    {
+      "name": "reuters",
+      "display_name": "Reuters",
+      "url": "https://www.reuters.com/",
+      "status": "degraded",
+      "last_success_at": null,
+      "items_collected": 0,
+      "last_error": null
+    },
+    {
+      "name": "sec_edgar",
+      "display_name": "SEC EDGAR",
+      "url": "https://www.sec.gov/edgar/search/",
+      "status": "ok",
+      "last_success_at": "2026-12-16T00:00:24.353431+00:00",
+      "items_collected": 1720,
+      "last_error": null
+    },
+    {
+      "name": "techcrunch",
+      "display_name": "TechCrunch",
+      "url": "https://techcrunch.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-16T00:00:19.118777+00:00",
+      "items_collected": 907,
+      "last_error": null
+    }
+  ],
+  "runs": [
+    {
+      "started_at": "2026-12-16 07:59",
+      "status": "success",
+      "new_items": 162,
+      "deduped_count": 103,
+      "failed_sources": []
+    },
+    {
+      "started_at": "2026-12-15 07:59",
+      "status": "success",
+      "new_items": 153,
+      "deduped_count": 115,
+      "failed_sources": []
+    },
+    {
+      "started_at": "2026-12-14 07:59",
+      "status": "success",
+      "new_items": 97,
+      "deduped_count": 168,
+      "failed_sources": []
+    },
+    {
+      "started_at": "2026-12-13 07:59",
+      "status": "success",
+      "new_items": 102,
+      "deduped_count": 165,
+      "failed_sources": []
+    },
+    {
+      "started_at": "2026-12-12 07:59",
+      "status": "success",
+      "new_items": 152,
+      "deduped_count": 118,
+      "failed_sources": []
+    },
+    {
+      "started_at": "2026-12-11 07:59",
+      "status": "success",
+      "new_items": 163,
+      "deduped_count": 103,
+      "failed_sources": []
+    },
+    {
+      "started_at": "2026-12-10 08:05",
+      "status": "success",
+      "new_items": 15,
+      "deduped_count": 253,
+      "failed_sources": []
+    },
+    {
+      "started_at": "2026-12-10 07:59",
+      "status": "success",
+      "new_items": 157,
+      "deduped_count": 111,
+      "failed_sources": []
+    },
+    {
+      "started_at": "2026-12-09 08:26",
+      "status": "success",
+      "new_items": 7,
+      "deduped_count": 269,
+      "failed_sources": []
+    },
+    {
+      "started_at": "2026-12-09 08:20",
+      "status": "success",
+      "new_items": 3,
+      "deduped_count": 272,
+      "failed_sources": []
+    }
+  ]
+}
