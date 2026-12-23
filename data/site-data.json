@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-22T00:03:43.178425+00:00",
-  "date": "2026-12-22",
+  "generated_at": "2026-12-23T00:05:29.589575+00:00",
+  "date": "2026-12-23",
   "hot": [
     {
       "title_cn": null,
-      "title_orig": "Opus 5.6 and Sonnet 5.6",
+      "title_orig": "Starship Caught",
       "summary_cn": null,
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-22 03:36",
+      "published_at": "2026-12-23 03:46",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -20,7 +20,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 880 赞/1021 评论；4.4 小时前；1 个独立信源",
+      "note": "HN 846 赞/477 评论；4.2 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -29,14 +29,14 @@
       "next_action": null
     },
     {
-      "title_cn": "不要取消订阅，将您的跟踪数据开源",
-      "title_orig": "Don't cancel your subscriptions, open-source your traces",
+      "title_cn": null,
+      "title_orig": "OpenRouter Introduces \"Verified ZDR\"",
       "summary_cn": null,
-      "url": "https://www.jonat.li/writing/share-your-traces",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-22 04:45",
+      "published_at": "2026-12-23 04:33",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -46,23 +46,23 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 461 赞/119 评论；3.3 小时前；1 个独立信源",
-      "opp_type": "创业",
-      "cost_range": "预估 ¥0–2,000（主要是个人时间成本；域名/服务器等小额支出）",
-      "monetization": "变现路径待验证：建议先阅读原文确认付费模式，再找 3–5 个潜在付费用户访谈。理论上的盈利空间不等于已验证收入。",
-      "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
-      "risks": "主要风险：需求真实性未验证；竞争格局未调研；热度不等于付费意愿。",
-      "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
+      "note": "HN 298 赞/116 评论；3.5 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
     },
     {
-      "title_cn": "上传您的代理日志，以加速开源 LLM 研究",
-      "title_orig": "Upload your agent logs to accelerate open-source LLM research",
+      "title_cn": "我不愿意受人工智能公司的支配",
+      "title_orig": "I do not consent to be governed by AI corporations",
       "summary_cn": null,
-      "url": "https://commontraces.org/",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "AI",
-      "published_at": "2026-12-22 03:52",
+      "published_at": "2026-12-23 03:28",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -72,33 +72,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 281 赞/36 评论；4.1 小时前；1 个独立信源",
-      "opp_type": "AI",
-      "cost_range": "预估 ¥0–2,000（主要是个人时间成本；域名/服务器等小额支出）",
-      "monetization": "变现路径待验证：建议先阅读原文确认付费模式，再找 3–5 个潜在付费用户访谈。理论上的盈利空间不等于已验证收入。",
-      "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
-      "risks": "主要风险：需求真实性未验证；竞争格局未调研；热度不等于付费意愿。",
-      "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
-    },
-    {
-      "title_cn": null,
-      "title_orig": "Portugal's largest bank shuts website and app after cyberattack",
-      "summary_cn": null,
-      "url": "https://www.cgd.pt/",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-22 04:57",
-      "score": 73.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 30.0,
-        "时效性": 25.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 163 赞/77 评论；3.1 小时前；1 个独立信源",
+      "note": "HN 288 赞/90 评论；4.6 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -108,13 +82,13 @@
     },
     {
       "title_cn": null,
-      "title_orig": "macOS Golden Gate 27.3.1 Released",
+      "title_orig": "Google got Gemini back to the frontier",
       "summary_cn": null,
-      "url": "https://support.apple.com/en-us/150285",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "source": "hackernews",
       "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-22 04:56",
+      "category": "AI",
+      "published_at": "2026-12-23 03:47",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -124,7 +98,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 64 赞/43 评论；3.1 小时前；1 个独立信源",
+      "note": "HN 191 赞/67 评论；4.2 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -134,13 +108,13 @@
     },
     {
       "title_cn": null,
-      "title_orig": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "title_orig": "AI is worse for the climate than previously known",
       "summary_cn": null,
-      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-22 03:10",
+      "published_at": "2026-12-23 05:02",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -150,59 +124,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 93 赞/58 评论；4.8 小时前；1 个独立信源",
-      "opp_type": null,
-      "cost_range": null,
-      "monetization": null,
-      "mvp_plan": null,
-      "risks": null,
-      "next_action": null
-    },
-    {
-      "title_cn": "牛津发现失传的约翰·勒·卡雷中篇小说，主角为乔治·斯迈利",
-      "title_orig": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
-      "summary_cn": null,
-      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-22 02:23",
-      "score": 73.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 30.0,
-        "时效性": 25.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 91 赞/35 评论；5.6 小时前；1 个独立信源",
-      "opp_type": null,
-      "cost_range": null,
-      "monetization": null,
-      "mvp_plan": null,
-      "risks": null,
-      "next_action": null
-    },
-    {
-      "title_cn": "星际飞船飞行任务 16",
-      "title_orig": "Starship Flight 16",
-      "summary_cn": null,
-      "url": "https://www.spacex.com/launches/starship-flight-16",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-22 05:10",
-      "score": 73.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 30.0,
-        "时效性": 25.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 190 赞/71 评论；2.8 小时前；1 个独立信源",
+      "note": "HN 208 赞/127 评论；3.0 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -212,13 +134,13 @@
     },
     {
       "title_cn": null,
-      "title_orig": "Git 2.98",
+      "title_orig": "Anthropic's Crypto-Notes",
       "summary_cn": null,
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "url": "https://github.com/anthropics/crypto-notes",
       "source": "hackernews",
       "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-22 02:24",
+      "category": "AI",
+      "published_at": "2026-12-23 03:56",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -228,7 +150,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 79 赞/17 评论；5.6 小时前；1 个独立信源",
+      "note": "HN 134 赞/52 评论；4.1 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -237,14 +159,14 @@
       "next_action": null
     },
     {
-      "title_cn": "据称，Meta 通过 Anna's Archive 传播了 82 TB 的盗版书籍，这是迄今为止已知规模最大的",
-      "title_orig": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
+      "title_cn": null,
+      "title_orig": "Blood – Programming Language",
       "summary_cn": null,
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
+      "url": "https://github.com/anomalyco/blood",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-22 06:00",
+      "published_at": "2026-12-23 04:37",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -254,7 +176,85 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 86 赞/36 评论；2.0 小时前；1 个独立信源",
+      "note": "HN 257 赞/124 评论；3.4 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": null,
+      "title_orig": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "summary_cn": null,
+      "url": "https://mistral.ai/pricing/",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-23 06:02",
+      "score": 72.6,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 29.6,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 77 赞/13 评论；2.0 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": null,
+      "title_orig": "BOOX Picco",
+      "summary_cn": null,
+      "url": "https://shop.boox.com/products/picco",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-23 05:37",
+      "score": 71.6,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 28.6,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 42 赞/31 评论；2.4 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": null,
+      "title_orig": "My challenge to everyone making TLA+ model checkers",
+      "summary_cn": null,
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-23 04:30",
+      "score": 70.9,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 27.9,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 69 赞/8 评论；3.5 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -319,7 +319,7 @@
       "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
     },
     {
-      "title_cn": null,
+      "title_cn": "Opensky – OpenAI Skydive 的开源替代方案",
       "title_orig": "Opensky – Open-source alternative to OpenAI Skydive",
       "summary_cn": null,
       "url": "https://github.com/saadkamal/opensky",
@@ -401,9 +401,9 @@
     }
   ],
   "stats": {
-    "last_ok": "2026-12-22 08:00",
+    "last_ok": "2026-12-23 08:00",
     "success_rate": 1.0,
-    "runs_total": 79,
+    "runs_total": 80,
     "hot_count": 10,
     "opp_count": 5
   },
@@ -413,8 +413,8 @@
       "display_name": "GitHub Star 增速",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-21T23:59:32.857329+00:00",
-      "items_collected": 304,
+      "last_success_at": "2026-12-22T23:59:28.800911+00:00",
+      "items_collected": 312,
       "last_error": null
     },
     {
@@ -422,8 +422,8 @@
       "display_name": "GitHub Trending",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-21T23:59:25.353961+00:00",
-      "items_collected": 199,
+      "last_success_at": "2026-12-22T23:59:21.734121+00:00",
+      "items_collected": 203,
       "last_error": null
     },
     {
@@ -431,8 +431,8 @@
       "display_name": "GitHub Trending 分语言",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-21T23:59:37.102251+00:00",
-      "items_collected": 462,
+      "last_success_at": "2026-12-22T23:59:33.997319+00:00",
+      "items_collected": 470,
       "last_error": null
     },
     {
@@ -440,8 +440,8 @@
       "display_name": "Google DeepMind",
       "url": "https://deepmind.google/",
       "status": "ok",
-      "last_success_at": "2026-12-22T00:00:30.715765+00:00",
-      "items_collected": 47,
+      "last_success_at": "2026-12-23T00:00:46.076170+00:00",
+      "items_collected": 48,
       "last_error": null
     },
     {
@@ -449,8 +449,8 @@
       "display_name": "Google Trends",
       "url": "https://trends.google.com/trends/",
       "status": "ok",
-      "last_success_at": "2026-12-22T00:00:32.450754+00:00",
-      "items_collected": 752,
+      "last_success_at": "2026-12-23T00:00:48.138649+00:00",
+      "items_collected": 762,
       "last_error": null
     },
     {
@@ -458,8 +458,8 @@
       "display_name": "Hacker News",
       "url": "https://news.ycombinator.com/",
       "status": "ok",
-      "last_success_at": "2026-12-22T00:00:17.007205+00:00",
-      "items_collected": 2026,
+      "last_success_at": "2026-12-23T00:00:21.267432+00:00",
+      "items_collected": 2056,
       "last_error": null
     },
     {
@@ -467,7 +467,7 @@
       "display_name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "status": "ok",
-      "last_success_at": "2026-12-22T00:00:22.654056+00:00",
+      "last_success_at": "2026-12-23T00:00:27.647309+00:00",
       "items_collected": 133,
       "last_error": null
     },
@@ -476,8 +476,8 @@
       "display_name": "OpenAI News",
       "url": "https://openai.com/news/",
       "status": "ok",
-      "last_success_at": "2026-12-22T00:00:20.704767+00:00",
-      "items_collected": 211,
+      "last_success_at": "2026-12-23T00:00:25.485735+00:00",
+      "items_collected": 215,
       "last_error": null
     },
     {
@@ -485,8 +485,8 @@
       "display_name": "Product Hunt",
       "url": "https://www.producthunt.com/",
       "status": "ok",
-      "last_success_at": "2026-12-22T00:00:18.450896+00:00",
-      "items_collected": 1379,
+      "last_success_at": "2026-12-23T00:00:23.004690+00:00",
+      "items_collected": 1399,
       "last_error": null
     },
     {
@@ -503,8 +503,8 @@
       "display_name": "SEC EDGAR",
       "url": "https://www.sec.gov/edgar/search/",
       "status": "ok",
-      "last_success_at": "2026-12-22T00:00:28.770602+00:00",
-      "items_collected": 1880,
+      "last_success_at": "2026-12-23T00:00:44.108741+00:00",
+      "items_collected": 1920,
       "last_error": null
     },
     {
@@ -512,12 +512,19 @@
       "display_name": "TechCrunch",
       "url": "https://techcrunch.com/",
       "status": "ok",
-      "last_success_at": "2026-12-22T00:00:24.365855+00:00",
-      "items_collected": 985,
+      "last_success_at": "2026-12-23T00:00:29.799883+00:00",
+      "items_collected": 994,
       "last_error": null
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-23 07:59",
+      "status": "success",
+      "new_items": 154,
+      "deduped_count": 118,
+      "failed_sources": []
+    },
     {
       "started_at": "2026-12-22 07:59",
       "status": "success",
@@ -579,13 +586,6 @@
       "status": "success",
       "new_items": 97,
       "deduped_count": 168,
-      "failed_sources": []
-    },
-    {
-      "started_at": "2026-12-13 07:59",
-      "status": "success",
-      "new_items": 102,
-      "deduped_count": 165,
       "failed_sources": []
     }
   ]
