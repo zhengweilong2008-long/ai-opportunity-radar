@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-23T00:05:29.589575+00:00",
-  "date": "2026-12-23",
+  "generated_at": "2026-12-24T00:08:27.258892+00:00",
+  "date": "2026-12-24",
   "hot": [
     {
       "title_cn": null,
-      "title_orig": "Starship Caught",
+      "title_orig": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
       "summary_cn": null,
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-23 03:46",
+      "published_at": "2026-12-24 04:02",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -20,7 +20,33 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 846 赞/477 评论；4.2 小时前；1 个独立信源",
+      "note": "HN 116 赞/29 评论；4.0 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": "《Paged Out》第10期 [pdf]",
+      "title_orig": "Paged Out Issue #10 [pdf]",
+      "summary_cn": null,
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-24 04:57",
+      "score": 73.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 30.0,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 111 赞/11 评论；3.1 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -30,39 +56,13 @@
     },
     {
       "title_cn": null,
-      "title_orig": "OpenRouter Introduces \"Verified ZDR\"",
+      "title_orig": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
       "summary_cn": null,
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-23 04:33",
-      "score": 73.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 30.0,
-        "时效性": 25.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 298 赞/116 评论；3.5 小时前；1 个独立信源",
-      "opp_type": null,
-      "cost_range": null,
-      "monetization": null,
-      "mvp_plan": null,
-      "risks": null,
-      "next_action": null
-    },
-    {
-      "title_cn": "我不愿意受人工智能公司的支配",
-      "title_orig": "I do not consent to be governed by AI corporations",
-      "summary_cn": null,
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "url": "https://news.ycombinator.com/item?id=51027707",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "AI",
-      "published_at": "2026-12-23 03:28",
+      "published_at": "2026-12-24 03:26",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -72,7 +72,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 288 赞/90 评论；4.6 小时前；1 个独立信源",
+      "note": "HN 326 赞/145 评论；4.6 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -81,14 +81,14 @@
       "next_action": null
     },
     {
-      "title_cn": null,
-      "title_orig": "Google got Gemini back to the frontier",
+      "title_cn": "用于 AI 代理沙盒的 Firecracker 与 GVisor 对比",
+      "title_orig": "Firecracker vs. GVisor for AI Agent Sandboxes",
       "summary_cn": null,
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "AI",
-      "published_at": "2026-12-23 03:47",
+      "published_at": "2026-12-24 03:56",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -98,7 +98,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 191 赞/67 评论；4.2 小时前；1 个独立信源",
+      "note": "HN 97 赞/51 评论；4.1 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -108,13 +108,13 @@
     },
     {
       "title_cn": null,
-      "title_orig": "AI is worse for the climate than previously known",
+      "title_orig": "Ask HN: Books where one page holds what took you years to learn?",
       "summary_cn": null,
-      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "url": "https://news.ycombinator.com/item?id=51028704",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-23 05:02",
+      "published_at": "2026-12-24 04:49",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -124,7 +124,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 208 赞/127 评论；3.0 小时前；1 个独立信源",
+      "note": "HN 134 赞/135 评论；3.2 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -133,24 +133,24 @@
       "next_action": null
     },
     {
-      "title_cn": null,
-      "title_orig": "Anthropic's Crypto-Notes",
+      "title_cn": "技术本笃会之路",
+      "title_orig": "The Technobenedictine Way",
       "summary_cn": null,
-      "url": "https://github.com/anthropics/crypto-notes",
+      "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last/",
       "source": "hackernews",
       "source_display": "Hacker News",
-      "category": "AI",
-      "published_at": "2026-12-23 03:56",
-      "score": 73.0,
+      "category": "科技",
+      "published_at": "2026-12-24 03:21",
+      "score": 72.4,
       "confidence": "实际热度",
       "reasons": {
-        "互动数据": 30.0,
+        "互动数据": 29.4,
         "时效性": 25.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 134 赞/52 评论；4.1 小时前；1 个独立信源",
+      "note": "HN 61 赞/20 评论；4.7 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -160,23 +160,23 @@
     },
     {
       "title_cn": null,
-      "title_orig": "Blood – Programming Language",
+      "title_orig": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
       "summary_cn": null,
-      "url": "https://github.com/anomalyco/blood",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-23 04:37",
-      "score": 73.0,
+      "published_at": "2026-12-24 05:18",
+      "score": 72.0,
       "confidence": "实际热度",
       "reasons": {
-        "互动数据": 30.0,
+        "互动数据": 29.0,
         "时效性": 25.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 257 赞/124 评论；3.4 小时前；1 个独立信源",
+      "note": "HN 57 赞/19 评论；2.7 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -186,39 +186,13 @@
     },
     {
       "title_cn": null,
-      "title_orig": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "title_orig": "Exercise does not cause Atrial Fibrillation in men",
       "summary_cn": null,
-      "url": "https://mistral.ai/pricing/",
+      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-23 06:02",
-      "score": 72.6,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 29.6,
-        "时效性": 25.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 77 赞/13 评论；2.0 小时前；1 个独立信源",
-      "opp_type": null,
-      "cost_range": null,
-      "monetization": null,
-      "mvp_plan": null,
-      "risks": null,
-      "next_action": null
-    },
-    {
-      "title_cn": null,
-      "title_orig": "BOOX Picco",
-      "summary_cn": null,
-      "url": "https://shop.boox.com/products/picco",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2026-12-23 05:37",
+      "published_at": "2026-12-24 05:04",
       "score": 71.6,
       "confidence": "实际热度",
       "reasons": {
@@ -228,7 +202,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 42 赞/31 评论；2.4 小时前；1 个独立信源",
+      "note": "HN 49 赞/22 评论；2.9 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -238,23 +212,49 @@
     },
     {
       "title_cn": null,
-      "title_orig": "My challenge to everyone making TLA+ model checkers",
+      "title_orig": "Perplexity for Engineering",
       "summary_cn": null,
-      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2026-12-23 04:30",
-      "score": 70.9,
+      "published_at": "2026-12-24 04:41",
+      "score": 69.2,
       "confidence": "实际热度",
       "reasons": {
-        "互动数据": 27.9,
+        "互动数据": 26.2,
         "时效性": 25.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 69 赞/8 评论；3.5 小时前；1 个独立信源",
+      "note": "HN 37 赞/15 评论；3.3 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": null,
+      "title_orig": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "summary_cn": null,
+      "url": "https://hexagonmath.org/2612.06298v1",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-24 04:45",
+      "score": 68.5,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 25.5,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 49 赞/6 评论；3.3 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -319,33 +319,6 @@
       "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
     },
     {
-      "title_cn": "Opensky – OpenAI Skydive 的开源替代方案",
-      "title_orig": "Opensky – Open-source alternative to OpenAI Skydive",
-      "summary_cn": null,
-      "url": "https://github.com/saadkamal/opensky",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "AI",
-      "published_at": "2026-12-16 23:19",
-      "score": 64.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "真实需求证据": 20.0,
-        "变现路径清晰度": 6.0,
-        "低成本启动适配度": 16.0,
-        "趋势增长潜力": 12.0,
-        "竞争与差异化": 5.0,
-        "个人可执行性": 5.0
-      },
-      "note": "高互动（真实数据）；未提及明确付费模式；开源/个人项目属性，启动成本低；规则评分，待人工复核",
-      "opp_type": "AI",
-      "cost_range": "预估 ¥0–2,000（主要是个人时间成本；域名/服务器等小额支出）",
-      "monetization": "变现路径待验证：建议先阅读原文确认付费模式，再找 3–5 个潜在付费用户访谈。理论上的盈利空间不等于已验证收入。",
-      "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
-      "risks": "主要风险：需求真实性未验证；竞争格局未调研；热度不等于付费意愿。",
-      "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
-    },
-    {
       "title_cn": "上传您的代理日志，以加速开源 LLM 研究",
       "title_orig": "Upload your agent logs to accelerate open-source LLM research",
       "summary_cn": null,
@@ -398,12 +371,39 @@
       "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
       "risks": "主要风险：需求真实性未验证；竞争格局未调研；热度不等于付费意愿。",
       "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
+    },
+    {
+      "title_cn": "无需支付 Claude API 费用",
+      "title_orig": "Don't Pay Claude API Rates",
+      "summary_cn": null,
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2026-12-20 06:47",
+      "score": 61.0,
+      "confidence": "实际热度",
+      "reasons": {
+        "真实需求证据": 20.0,
+        "变现路径清晰度": 14.0,
+        "低成本启动适配度": 8.0,
+        "趋势增长潜力": 9.0,
+        "竞争与差异化": 5.0,
+        "个人可执行性": 5.0
+      },
+      "note": "高互动（真实数据）；提及付费/API/订阅模式（待验证）；未明确低成本属性；规则评分，待人工复核",
+      "opp_type": "创业",
+      "cost_range": "预估 ¥0–2,000（主要是个人时间成本；域名/服务器等小额支出）",
+      "monetization": "变现路径待验证：建议先阅读原文确认付费模式，再找 3–5 个潜在付费用户访谈。理论上的盈利空间不等于已验证收入。",
+      "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
+      "risks": "主要风险：需求真实性未验证；竞争格局未调研；热度不等于付费意愿。",
+      "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
     }
   ],
   "stats": {
-    "last_ok": "2026-12-23 08:00",
+    "last_ok": "2026-12-24 08:04",
     "success_rate": 1.0,
-    "runs_total": 80,
+    "runs_total": 82,
     "hot_count": 10,
     "opp_count": 5
   },
@@ -413,8 +413,8 @@
       "display_name": "GitHub Star 增速",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-22T23:59:28.800911+00:00",
-      "items_collected": 312,
+      "last_success_at": "2026-12-24T00:03:10.271494+00:00",
+      "items_collected": 316,
       "last_error": null
     },
     {
@@ -422,8 +422,8 @@
       "display_name": "GitHub Trending",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-22T23:59:21.734121+00:00",
-      "items_collected": 203,
+      "last_success_at": "2026-12-24T00:03:02.535109+00:00",
+      "items_collected": 205,
       "last_error": null
     },
     {
@@ -431,8 +431,8 @@
       "display_name": "GitHub Trending 分语言",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-22T23:59:33.997319+00:00",
-      "items_collected": 470,
+      "last_success_at": "2026-12-24T00:03:15.888582+00:00",
+      "items_collected": 475,
       "last_error": null
     },
     {
@@ -440,7 +440,7 @@
       "display_name": "Google DeepMind",
       "url": "https://deepmind.google/",
       "status": "ok",
-      "last_success_at": "2026-12-23T00:00:46.076170+00:00",
+      "last_success_at": "2026-12-24T00:04:52.171376+00:00",
       "items_collected": 48,
       "last_error": null
     },
@@ -449,8 +449,8 @@
       "display_name": "Google Trends",
       "url": "https://trends.google.com/trends/",
       "status": "ok",
-      "last_success_at": "2026-12-23T00:00:48.138649+00:00",
-      "items_collected": 762,
+      "last_success_at": "2026-12-24T00:04:55.321625+00:00",
+      "items_collected": 774,
       "last_error": null
     },
     {
@@ -458,8 +458,8 @@
       "display_name": "Hacker News",
       "url": "https://news.ycombinator.com/",
       "status": "ok",
-      "last_success_at": "2026-12-23T00:00:21.267432+00:00",
-      "items_collected": 2056,
+      "last_success_at": "2026-12-24T00:04:01.487988+00:00",
+      "items_collected": 2087,
       "last_error": null
     },
     {
@@ -467,7 +467,7 @@
       "display_name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "status": "ok",
-      "last_success_at": "2026-12-23T00:00:27.647309+00:00",
+      "last_success_at": "2026-12-24T00:04:07.485012+00:00",
       "items_collected": 133,
       "last_error": null
     },
@@ -476,8 +476,8 @@
       "display_name": "OpenAI News",
       "url": "https://openai.com/news/",
       "status": "ok",
-      "last_success_at": "2026-12-23T00:00:25.485735+00:00",
-      "items_collected": 215,
+      "last_success_at": "2026-12-24T00:04:05.327680+00:00",
+      "items_collected": 216,
       "last_error": null
     },
     {
@@ -485,26 +485,26 @@
       "display_name": "Product Hunt",
       "url": "https://www.producthunt.com/",
       "status": "ok",
-      "last_success_at": "2026-12-23T00:00:23.004690+00:00",
-      "items_collected": 1399,
+      "last_success_at": "2026-12-24T00:04:03.076931+00:00",
+      "items_collected": 1419,
       "last_error": null
     },
     {
       "name": "reuters",
       "display_name": "Reuters",
       "url": "https://www.reuters.com/",
-      "status": "degraded",
+      "status": "failed",
       "last_success_at": null,
       "items_collected": 0,
-      "last_error": null
+      "last_error": "Reuters 无官方接口；Google News 间接覆盖也失败：请求失败（3 次）：https://news.google.com/rss/search?q=site%3Areuters.com+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen：Server error '503 Service Unavailable' for url 'https://news.google.com/rss/search?q=site%3Areuters.com+when%3A1d&hl=en-US&gl=US&ceid=US%3Aen'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
     },
     {
       "name": "sec_edgar",
       "display_name": "SEC EDGAR",
       "url": "https://www.sec.gov/edgar/search/",
       "status": "ok",
-      "last_success_at": "2026-12-23T00:00:44.108741+00:00",
-      "items_collected": 1920,
+      "last_success_at": "2026-12-24T00:04:50.198325+00:00",
+      "items_collected": 1960,
       "last_error": null
     },
     {
@@ -512,12 +512,28 @@
       "display_name": "TechCrunch",
       "url": "https://techcrunch.com/",
       "status": "ok",
-      "last_success_at": "2026-12-23T00:00:29.799883+00:00",
-      "items_collected": 994,
+      "last_success_at": "2026-12-24T00:04:09.466175+00:00",
+      "items_collected": 1000,
       "last_error": null
     }
   ],
   "runs": [
+    {
+      "started_at": "2026-12-24 08:02",
+      "status": "partial",
+      "new_items": 5,
+      "deduped_count": 250,
+      "failed_sources": [
+        "reuters"
+      ]
+    },
+    {
+      "started_at": "2026-12-24 07:59",
+      "status": "success",
+      "new_items": 136,
+      "deduped_count": 139,
+      "failed_sources": []
+    },
     {
       "started_at": "2026-12-23 07:59",
       "status": "success",
@@ -572,20 +588,6 @@
       "status": "success",
       "new_items": 162,
       "deduped_count": 103,
-      "failed_sources": []
-    },
-    {
-      "started_at": "2026-12-15 07:59",
-      "status": "success",
-      "new_items": 153,
-      "deduped_count": 115,
-      "failed_sources": []
-    },
-    {
-      "started_at": "2026-12-14 07:59",
-      "status": "success",
-      "new_items": 97,
-      "deduped_count": 168,
       "failed_sources": []
     }
   ]
