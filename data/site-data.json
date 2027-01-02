@@ -1,16 +1,16 @@
 {
-  "generated_at": "2027-01-01T00:05:26.591622+00:00",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-02T00:04:39.511788+00:00",
+  "date": "2027-01-02",
   "hot": [
     {
       "title_cn": null,
-      "title_orig": "River-1-Base: 2.66T-parameter open-weight model",
+      "title_orig": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
       "summary_cn": null,
-      "url": "https://river.ai/river-1-base",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2027-01-01 02:35",
+      "published_at": "2027-01-02 04:14",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -20,7 +20,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 466 赞/107 评论；5.4 小时前；1 个独立信源",
+      "note": "HN 123 赞/35 评论；3.8 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -30,13 +30,13 @@
     },
     {
       "title_cn": null,
-      "title_orig": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "title_orig": "Detecting speech without AI in just 18 KiB of C",
       "summary_cn": null,
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "url": "https://arxiv.org/abs/2612.49265",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "AI",
-      "published_at": "2027-01-01 06:05",
+      "published_at": "2027-01-02 04:54",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -46,7 +46,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 73 赞/41 评论；1.9 小时前；1 个独立信源",
+      "note": "HN 100 赞/24 评论；3.1 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -56,13 +56,13 @@
     },
     {
       "title_cn": null,
-      "title_orig": "Grok 5",
+      "title_orig": "Tell HN: Travis CI shutting down by July 2027",
       "summary_cn": null,
-      "url": "https://spacexsi.com/news/grok-5",
+      "url": "https://news.ycombinator.com/item?id=51150413",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2027-01-01 04:43",
+      "published_at": "2027-01-02 02:48",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -72,7 +72,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 560 赞/397 评论；3.3 小时前；1 个独立信源",
+      "note": "HN 287 赞/80 评论；5.2 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -82,13 +82,13 @@
     },
     {
       "title_cn": null,
-      "title_orig": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "title_orig": "Ask HN: Print magazines worth supporting?",
       "summary_cn": null,
-      "url": "https://news.ycombinator.com/item?id=51139671",
+      "url": "https://news.ycombinator.com/item?id=51149801",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2027-01-01 06:33",
+      "published_at": "2027-01-02 02:06",
       "score": 73.0,
       "confidence": "实际热度",
       "reasons": {
@@ -98,7 +98,7 @@
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 104 赞/68 评论；1.5 小时前；1 个独立信源",
+      "note": "HN 58 赞/91 评论；5.9 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -108,23 +108,49 @@
     },
     {
       "title_cn": null,
-      "title_orig": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "title_orig": "Is there anything left in the dream of cold fusion?",
       "summary_cn": null,
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "source": "hackernews",
+      "source_display": "Hacker News",
+      "category": "科技",
+      "published_at": "2027-01-02 06:25",
+      "score": 70.9,
+      "confidence": "实际热度",
+      "reasons": {
+        "互动数据": 27.9,
+        "时效性": 25.0,
+        "独立信源": 6.0,
+        "信源可靠性": 12.0,
+        "趋势增长": 0.0
+      },
+      "note": "HN 34 赞/36 评论；1.6 小时前；1 个独立信源",
+      "opp_type": null,
+      "cost_range": null,
+      "monetization": null,
+      "mvp_plan": null,
+      "risks": null,
+      "next_action": null
+    },
+    {
+      "title_cn": null,
+      "title_orig": "Ask HN: What tools are you using to avoid AI lock in?",
+      "summary_cn": null,
+      "url": "https://news.ycombinator.com/item?id=51147014",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "AI",
-      "published_at": "2027-01-01 05:12",
-      "score": 73.0,
+      "published_at": "2027-01-01 22:12",
+      "score": 68.0,
       "confidence": "实际热度",
       "reasons": {
         "互动数据": 30.0,
-        "时效性": 25.0,
+        "时效性": 20.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 271 赞/111 评论；2.8 小时前；1 个独立信源",
+      "note": "HN 118 赞/141 评论；9.8 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -134,23 +160,23 @@
     },
     {
       "title_cn": null,
-      "title_orig": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "title_orig": "TRELLIS.3",
       "summary_cn": null,
-      "url": "https://orlp.net/blog/anchorsort/",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2027-01-01 03:20",
-      "score": 73.0,
+      "published_at": "2027-01-02 01:06",
+      "score": 68.0,
       "confidence": "实际热度",
       "reasons": {
         "互动数据": 30.0,
-        "时效性": 25.0,
+        "时效性": 20.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 82 赞/16 评论；4.7 小时前；1 个独立信源",
+      "note": "HN 628 赞/213 评论；6.9 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -160,23 +186,23 @@
     },
     {
       "title_cn": null,
-      "title_orig": "Ask HN: Good Alternatives to Claude?",
+      "title_orig": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
       "summary_cn": null,
-      "url": "https://news.ycombinator.com/item?id=51139409",
+      "url": "https://ooopsie.dev/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2027-01-01 06:05",
-      "score": 72.9,
+      "published_at": "2027-01-01 21:29",
+      "score": 68.0,
       "confidence": "实际热度",
       "reasons": {
-        "互动数据": 29.9,
-        "时效性": 25.0,
+        "互动数据": 30.0,
+        "时效性": 20.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 57 赞/28 评论；1.9 小时前；1 个独立信源",
+      "note": "HN 136 赞/89 评论；10.5 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -186,23 +212,23 @@
     },
     {
       "title_cn": null,
-      "title_orig": "No One Knows What's Coming",
+      "title_orig": "What if the bottleneck is software demand, not supply?",
       "summary_cn": null,
-      "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2027-01-01 05:00",
-      "score": 70.0,
+      "published_at": "2027-01-01 23:43",
+      "score": 68.0,
       "confidence": "实际热度",
       "reasons": {
-        "互动数据": 27.0,
-        "时效性": 25.0,
+        "互动数据": 30.0,
+        "时效性": 20.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 37 赞/21 评论；3.0 小时前；1 个独立信源",
+      "note": "HN 431 赞/422 评论；8.3 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -212,49 +238,23 @@
     },
     {
       "title_cn": null,
-      "title_orig": "Open Problems in History",
+      "title_orig": "localhost has automatic subdomains",
       "summary_cn": null,
-      "url": "https://historyproblems.com/about",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
       "source": "hackernews",
       "source_display": "Hacker News",
       "category": "科技",
-      "published_at": "2027-01-01 06:28",
-      "score": 69.4,
+      "published_at": "2027-01-01 20:46",
+      "score": 68.0,
       "confidence": "实际热度",
       "reasons": {
-        "互动数据": 26.4,
-        "时效性": 25.0,
+        "互动数据": 30.0,
+        "时效性": 20.0,
         "独立信源": 6.0,
         "信源可靠性": 12.0,
         "趋势增长": 0.0
       },
-      "note": "HN 41 赞/13 评论；1.5 小时前；1 个独立信源",
-      "opp_type": null,
-      "cost_range": null,
-      "monetization": null,
-      "mvp_plan": null,
-      "risks": null,
-      "next_action": null
-    },
-    {
-      "title_cn": null,
-      "title_orig": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "summary_cn": null,
-      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "科技",
-      "published_at": "2027-01-01 04:11",
-      "score": 69.4,
-      "confidence": "实际热度",
-      "reasons": {
-        "互动数据": 26.4,
-        "时效性": 25.0,
-        "独立信源": 6.0,
-        "信源可靠性": 12.0,
-        "趋势增长": 0.0
-      },
-      "note": "HN 47 赞/10 评论；3.8 小时前；1 个独立信源",
+      "note": "HN 840 赞/193 评论；11.2 小时前；1 个独立信源",
       "opp_type": null,
       "cost_range": null,
       "monetization": null,
@@ -320,33 +320,6 @@
     },
     {
       "title_cn": null,
-      "title_orig": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "summary_cn": null,
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "source": "hackernews",
-      "source_display": "Hacker News",
-      "category": "AI",
-      "published_at": "2026-12-25 23:34",
-      "score": 59.0,
-      "confidence": "实际热度",
-      "reasons": {
-        "真实需求证据": 20.0,
-        "变现路径清晰度": 6.0,
-        "低成本启动适配度": 8.0,
-        "趋势增长潜力": 12.0,
-        "竞争与差异化": 5.0,
-        "个人可执行性": 8.0
-      },
-      "note": "高互动（真实数据）；未提及明确付费模式；未明确低成本属性；规则评分，待人工复核",
-      "opp_type": "AI",
-      "cost_range": "预估 ¥0–2,000（主要是个人时间成本；域名/服务器等小额支出）",
-      "monetization": "变现路径待验证：建议先阅读原文确认付费模式，再找 3–5 个潜在付费用户访谈。理论上的盈利空间不等于已验证收入。",
-      "mvp_plan": "最小可行验证（2 周内）：1）用现有工具做出可演示原型；2）发到 2–3 个相关社区收集反馈；3）目标拿到 10 条有效用户反馈再决定投入。",
-      "risks": "主要风险：需求真实性未验证；竞争格局未调研；热度不等于付费意愿。",
-      "next_action": "下一步：读原文抓关键信息 → 列出 3 个最可能付费的人群 → 做最小原型验证需求。"
-    },
-    {
-      "title_cn": null,
       "title_orig": "Second Brain for AI 4.2: One open-source memory for Claude, ChatGPT and Cursor",
       "summary_cn": null,
       "url": "https://www.producthunt.com/r/VWDY7NMFHU7SXK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+AI+Opportunity+Radar+%28ID%3A+308519%29",
@@ -401,11 +374,11 @@
     }
   ],
   "stats": {
-    "last_ok": "2027-01-01 08:00",
+    "last_ok": "2027-01-02 08:00",
     "success_rate": 1.0,
-    "runs_total": 90,
+    "runs_total": 91,
     "hot_count": 10,
-    "opp_count": 5
+    "opp_count": 4
   },
   "sources": [
     {
@@ -413,8 +386,8 @@
       "display_name": "GitHub Star 增速",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-31T23:59:26.621823+00:00",
-      "items_collected": 349,
+      "last_success_at": "2027-01-01T23:59:25.708918+00:00",
+      "items_collected": 351,
       "last_error": null
     },
     {
@@ -422,8 +395,8 @@
       "display_name": "GitHub Trending",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-31T23:59:20.061386+00:00",
-      "items_collected": 225,
+      "last_success_at": "2027-01-01T23:59:19.758000+00:00",
+      "items_collected": 227,
       "last_error": null
     },
     {
@@ -431,8 +404,8 @@
       "display_name": "GitHub Trending 分语言",
       "url": "https://github.com/trending",
       "status": "ok",
-      "last_success_at": "2026-12-31T23:59:31.478787+00:00",
-      "items_collected": 506,
+      "last_success_at": "2027-01-01T23:59:29.797171+00:00",
+      "items_collected": 510,
       "last_error": null
     },
     {
@@ -440,7 +413,7 @@
       "display_name": "Google DeepMind",
       "url": "https://deepmind.google/",
       "status": "ok",
-      "last_success_at": "2027-01-01T00:00:28.164106+00:00",
+      "last_success_at": "2027-01-02T00:00:02.428808+00:00",
       "items_collected": 49,
       "last_error": null
     },
@@ -449,8 +422,8 @@
       "display_name": "Google Trends",
       "url": "https://trends.google.com/trends/",
       "status": "ok",
-      "last_success_at": "2027-01-01T00:00:29.528690+00:00",
-      "items_collected": 852,
+      "last_success_at": "2027-01-02T00:00:03.584452+00:00",
+      "items_collected": 862,
       "last_error": null
     },
     {
@@ -458,8 +431,8 @@
       "display_name": "Hacker News",
       "url": "https://news.ycombinator.com/",
       "status": "ok",
-      "last_success_at": "2027-01-01T00:00:14.884153+00:00",
-      "items_collected": 2325,
+      "last_success_at": "2027-01-01T23:59:52.308844+00:00",
+      "items_collected": 2354,
       "last_error": null
     },
     {
@@ -467,7 +440,7 @@
       "display_name": "Hugging Face Blog",
       "url": "https://huggingface.co/blog",
       "status": "ok",
-      "last_success_at": "2027-01-01T00:00:20.042624+00:00",
+      "last_success_at": "2027-01-01T23:59:56.009777+00:00",
       "items_collected": 134,
       "last_error": null
     },
@@ -476,7 +449,7 @@
       "display_name": "OpenAI News",
       "url": "https://openai.com/news/",
       "status": "ok",
-      "last_success_at": "2027-01-01T00:00:18.085359+00:00",
+      "last_success_at": "2027-01-01T23:59:54.938985+00:00",
       "items_collected": 217,
       "last_error": null
     },
@@ -485,8 +458,8 @@
       "display_name": "Product Hunt",
       "url": "https://www.producthunt.com/",
       "status": "ok",
-      "last_success_at": "2027-01-01T00:00:16.016126+00:00",
-      "items_collected": 1579,
+      "last_success_at": "2027-01-01T23:59:53.244235+00:00",
+      "items_collected": 1599,
       "last_error": null
     },
     {
@@ -503,7 +476,7 @@
       "display_name": "SEC EDGAR",
       "url": "https://www.sec.gov/edgar/search/",
       "status": "ok",
-      "last_success_at": "2027-01-01T00:00:26.385819+00:00",
+      "last_success_at": "2027-01-02T00:00:00.694816+00:00",
       "items_collected": 2120,
       "last_error": null
     },
@@ -512,12 +485,19 @@
       "display_name": "TechCrunch",
       "url": "https://techcrunch.com/",
       "status": "ok",
-      "last_success_at": "2027-01-01T00:00:21.616240+00:00",
-      "items_collected": 1050,
+      "last_success_at": "2027-01-01T23:59:57.143905+00:00",
+      "items_collected": 1053,
       "last_error": null
     }
   ],
   "runs": [
+    {
+      "started_at": "2027-01-02 07:59",
+      "status": "success",
+      "new_items": 90,
+      "deduped_count": 175,
+      "failed_sources": []
+    },
     {
       "started_at": "2027-01-01 07:59",
       "status": "success",
@@ -584,13 +564,6 @@
       "failed_sources": [
         "reuters"
       ]
-    },
-    {
-      "started_at": "2026-12-24 07:59",
-      "status": "success",
-      "new_items": 136,
-      "deduped_count": 139,
-      "failed_sources": []
     }
   ]
 }
